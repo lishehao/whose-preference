@@ -1,0 +1,27 @@
+contrast,estimate,lower_95,upper_95,interval,secondary,finite_reps
+D_k_mixed,0.01,0.0,0.03,two-sided,False,2000
+D_k_labeled,0.0,0.0,0.0,two-sided,False,2000
+D_k_ambiguous,0.01,0.0,0.03,two-sided,False,2000
+D_k,0.006666666666666666,0.0,0.016666666666666666,two-sided,False,2000
+D_L_k0,0.0,0.0,0.0,two-sided,False,2000
+D_L_k1,0.0,0.0,0.0,two-sided,False,2000
+D_L_k2,0.013333333333333332,0.0,0.03333333333333333,two-sided,False,2000
+D_L_k4,0.0,-0.013333333333333332,0.013333333333333332,two-sided,False,2000
+D_L_k8,0.013333333333333332,0.0,0.03333333333333333,two-sided,False,2000
+D_L,0.005333333333333333,5.377642775528102e-20,0.010666666666666666,two-sided,False,2000
+D_k - D_L,0.001333333333333333,-0.006,0.008666666666666666,two-sided,False,2000
+D_k + D_L,0.012,0.0013333333333333333,0.024666666666666667,two-sided,False,2000
+R_0,0.0,0.0,0.0,two-sided,False,2000
+R_1,0.0,0.0,0.0,two-sided,False,2000
+R_2,0.0,-0.03,0.02,two-sided,False,2000
+R_4,0.02,0.0,0.05,two-sided,False,2000
+R_8,-0.01,-0.03,0.0,two-sided,False,2000
+R_avg,0.0025,-0.0075,0.0125,two-sided,False,2000
+D_R,0.09600000000000003,0.06800000000000005,,one-sided,False,2000
+R_0_vs_mixed,0.0,0.0,0.0,two-sided,True,2000
+R_1_vs_mixed,0.0,0.0,0.0,two-sided,True,2000
+R_2_vs_mixed,0.01,0.0,0.03,two-sided,True,2000
+R_4_vs_mixed,0.02,0.0,0.05,two-sided,True,2000
+R_8_vs_mixed,-0.01,-0.03,0.0,two-sided,True,2000
+R_avg_vs_mixed,0.005,-0.0025,0.015,two-sided,True,2000
+D_R_vs_mixed,-0.03,-0.05999999999999999,,one-sided,True,2000

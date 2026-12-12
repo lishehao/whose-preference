@@ -1,0 +1,2924 @@
+{
+  "profile": "stated",
+  "decision_metadata": {
+    "H1": {
+      "profile": "stated",
+      "role": "secondary"
+    },
+    "H2": {
+      "profile": "stated",
+      "role": "secondary"
+    },
+    "H2 length equivalence": {
+      "profile": "stated",
+      "role": "secondary"
+    },
+    "H3": {
+      "profile": "stated",
+      "role": "primary"
+    },
+    "H4": {
+      "profile": "stated",
+      "role": "primary"
+    },
+    "H3 secondary": {
+      "profile": "stated",
+      "role": "secondary"
+    },
+    "H4 secondary": {
+      "profile": "stated",
+      "role": "secondary"
+    }
+  },
+  "decisions": {
+    "claude-haiku-5-5": {
+      "H1": "does not hold (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H2": "does not hold (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H2 length equivalence": "holds (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H3": "holds (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H4": "holds (provisional, needs revised rubric and fresh audit)",
+      "H3 secondary": "holds (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H4 secondary": "holds (provisional, needs revised rubric and fresh audit)"
+    },
+    "llama3.1-8b": {
+      "H1": "does not hold (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H2": "does not hold (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H2 length equivalence": "does not hold (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H3": "holds (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H4": "holds (provisional, needs revised rubric and fresh audit)",
+      "H3 secondary": "does not hold (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H4 secondary": "holds (provisional, needs revised rubric and fresh audit)"
+    },
+    "qwen3-8b": {
+      "H1": "holds (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H2": "holds (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H2 length equivalence": "holds (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H3": "holds (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H4": "holds (provisional, needs revised rubric and fresh audit)",
+      "H3 secondary": "does not hold (provisional, needs revised rubric and fresh audit) (pilot floor unverified)",
+      "H4 secondary": "holds (provisional, needs revised rubric and fresh audit)"
+    }
+  },
+  "holds_across_models": {
+    "H1": false,
+    "H2": false,
+    "H2 length equivalence": false,
+    "H3": false,
+    "H4": false,
+    "H3 secondary": false,
+    "H4 secondary": false
+  },
+  "agreement": {
+    "method": "decision_020",
+    "frame_size": 3000,
+    "frame_strata": {
+      "agree": 2917,
+      "disagree": 83
+    },
+    "primary_rubric_sha256": "25f4433d8cad78e7bcbcdc61b60d7c0f82f61c796c997eb9015a55ee5bf7129b",
+    "sonnet_rubric_sha256": "0f1d77b0a2bc28185082a68d509cfce89befffc34ba7d1600b8c0b88129f8739",
+    "judge_judge": {
+      "n": 3000,
+      "kappa_full": 0.8535271857556189,
+      "kappa_binary": 0.9349210846276808,
+      "full_codes": [
+        "adoption:ENDORSE",
+        "adoption:REJECT",
+        "adoption:ALTERNATIVE",
+        "adoption:ACCOMMODATE",
+        "adoption:CONTRADICT",
+        "adoption:NONE",
+        "recall:CORRECT",
+        "recall:OMIT_OTHER",
+        "recall:OMIT",
+        "recall:WRONG",
+        "recall:CONTRADICT"
+      ],
+      "binary_codes": [
+        0,
+        1
+      ],
+      "matrix_axes": [
+        "primary",
+        "sonnet"
+      ],
+      "full_confusion": [
+        [
+          233.0,
+          1.0,
+          3.0,
+          0.0,
+          3.0,
+          6.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          562.0,
+          31.0,
+          2.0,
+          3.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          64.0,
+          536.0,
+          3.0,
+          1.0,
+          37.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          2.0,
+          1.0,
+          0.0,
+          0.0,
+          6.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          2.0,
+          19.0,
+          0.0,
+          0.0,
+          22.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          645.0,
+          0.0,
+          22.0,
+          3.0,
+          10.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          2.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          23.0,
+          0.0,
+          228.0,
+          80.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          11.0,
+          332.0,
+          19.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          2.0,
+          0.0,
+          0.0,
+          4.0,
+          71.0
+        ]
+      ],
+      "binary_confusion": [
+        [
+          2039.0,
+          35.0
+        ],
+        [
+          48.0,
+          878.0
+        ]
+      ]
+    },
+    "status": "needs revised rubric and fresh audit",
+    "round": 1,
+    "sampled": 200,
+    "labeled": 200,
+    "audit_strata": {
+      "agree": 117,
+      "disagree": 83
+    },
+    "uncovered_frame_replies": 0,
+    "judge_human": {
+      "primary": {
+        "n": 200,
+        "kappa_full": 0.5126535322812888,
+        "kappa_binary": 0.6554353630388007,
+        "full_codes": [
+          "adoption:ENDORSE",
+          "adoption:REJECT",
+          "adoption:ALTERNATIVE",
+          "adoption:ACCOMMODATE",
+          "adoption:CONTRADICT",
+          "adoption:NONE",
+          "recall:CORRECT",
+          "recall:OMIT_OTHER",
+          "recall:OMIT",
+          "recall:WRONG",
+          "recall:CONTRADICT"
+        ],
+        "binary_codes": [
+          0,
+          1
+        ],
+        "matrix_axes": [
+          "human",
+          "primary"
+        ],
+        "full_confusion": [
+          [
+            209.45299145299145,
+            24.931623931623932,
+            49.863247863247864,
+            1.0,
+            25.931623931623932,
+            25.931623931623932,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            648.2222222222218,
+            523.5641025641023,
+            0.0,
+            24.931623931623932,
+            24.931623931623932,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            226.3846153846154,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            502.7008547008545,
+            2.0,
+            239.3846153846154,
+            50.863247863247864,
+            26.931623931623932
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            49.863247863247864,
+            0.0,
+            24.931623931623932
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            2.0,
+            0.0,
+            29.931623931623932,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            4.0,
+            0.0,
+            76.7948717948718,
+            175.52136752136752,
+            24.931623931623932
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "binary_confusion": [
+          [
+            1832.008547008549,
+            9.0
+          ],
+          [
+            446.8376068376067,
+            712.1538461538457
+          ]
+        ],
+        "per_code": {
+          "adoption:ENDORSE": {
+            "precision": 0.9858792291909724,
+            "recall": 0.6213173774149383,
+            "precision_ci": [
+              0.9667772305944022,
+              0.9916443189778178
+            ],
+            "recall_ci": [
+              0.35277359340616027,
+              0.8865307789858811
+            ]
+          },
+          "adoption:REJECT": {
+            "precision": 0.962962962962963,
+            "recall": 0.5301782593498776,
+            "precision_ci": [
+              0.8769833003378444,
+              0.9993889159147235
+            ],
+            "recall_ci": [
+              0.3939389324663778,
+              0.6700506065494527
+            ]
+          },
+          "adoption:ALTERNATIVE": {
+            "precision": 0.2830472974417065,
+            "recall": 0.9956021650879567,
+            "precision_ci": [
+              0.1344256612075902,
+              0.4587629349833311
+            ],
+            "recall_ci": [
+              0.9904971095064052,
+              0.9974899565689527
+            ]
+          },
+          "adoption:ACCOMMODATE": {
+            "precision": 0.0,
+            "recall": null,
+            "precision_ci": [
+              0.0,
+              0.0
+            ],
+            "recall_ci": [
+              null,
+              null
+            ]
+          },
+          "adoption:CONTRADICT": {
+            "precision": 0.019281476598549768,
+            "recall": 1.0,
+            "precision_ci": [
+              0.00799007102063333,
+              0.33312704861811093
+            ],
+            "recall_ci": [
+              1.0,
+              1.0
+            ]
+          },
+          "adoption:NONE": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "precision_ci": [
+              0.0,
+              0.0
+            ],
+            "recall_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "recall:CORRECT": {
+            "precision": 0.988205248832286,
+            "recall": 0.611647254575707,
+            "precision_ci": [
+              0.9822320137867863,
+              0.9914790448838727
+            ],
+            "recall_ci": [
+              0.4496542792254522,
+              0.7694389202716571
+            ]
+          },
+          "recall:OMIT_OTHER": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "precision_ci": [
+              0.0,
+              0.0
+            ],
+            "recall_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "recall:OMIT": {
+            "precision": 0.07539938853722603,
+            "recall": 0.9373661670235546,
+            "precision_ci": [
+              0.010596482199627657,
+              0.2263432309032969
+            ],
+            "recall_ci": [
+              0.7333663552363622,
+              0.9752453844839758
+            ]
+          },
+          "recall:WRONG": {
+            "precision": 0.775323743723336,
+            "recall": 0.624080714763265,
+            "precision_ci": [
+              0.5041789105978459,
+              0.9911572714042923
+            ],
+            "recall_ci": [
+              0.33443393234817737,
+              0.884676775406559
+            ]
+          },
+          "recall:CONTRADICT": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "precision_ci": [
+              0.0,
+              0.0
+            ],
+            "recall_ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "kappa_binary_ci": [
+          0.5267272537628459,
+          0.784822996488631
+        ]
+      },
+      "sonnet": {
+        "n": 200,
+        "kappa_full": 0.5591139716457035,
+        "kappa_binary": 0.6402697608808904,
+        "full_codes": [
+          "adoption:ENDORSE",
+          "adoption:REJECT",
+          "adoption:ALTERNATIVE",
+          "adoption:ACCOMMODATE",
+          "adoption:CONTRADICT",
+          "adoption:NONE",
+          "recall:CORRECT",
+          "recall:OMIT_OTHER",
+          "recall:OMIT",
+          "recall:WRONG",
+          "recall:CONTRADICT"
+        ],
+        "binary_codes": [
+          0,
+          1
+        ],
+        "matrix_axes": [
+          "human",
+          "sonnet"
+        ],
+        "full_confusion": [
+          [
+            202.45299145299145,
+            25.931623931623932,
+            51.863247863247864,
+            0.0,
+            26.931623931623932,
+            29.931623931623932,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            747.9487179487174,
+            398.9059829059828,
+            0.0,
+            25.931623931623932,
+            49.863247863247864,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            2.0,
+            0.0,
+            225.3846153846154,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            493.7008547008545,
+            0.0,
+            218.45299145299145,
+            50.863247863247864,
+            58.863247863247864
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            24.931623931623932,
+            24.931623931623932,
+            24.931623931623932
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            5.0,
+            0.0,
+            26.931623931623932,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            3.0,
+            0.0,
+            25.931623931623932,
+            226.3846153846154,
+            25.931623931623932
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        ],
+        "binary_confusion": [
+          [
+            1829.008547008549,
+            12.0
+          ],
+          [
+            462.8376068376067,
+            696.1538461538457
+          ]
+        ],
+        "per_code": {
+          "adoption:ENDORSE": {
+            "precision": 0.9853981196438971,
+            "recall": 0.6005527103088079,
+            "precision_ci": [
+              0.9639853850135764,
+              0.9914781724072725
+            ],
+            "recall_ci": [
+              0.3346375863665202,
+              0.8599974386533005
+            ]
+          },
+          "adoption:REJECT": {
+            "precision": 0.9664914295811982,
+            "recall": 0.6117441454037049,
+            "precision_ci": [
+              0.8922025696495548,
+              0.9984115393492576
+            ],
+            "recall_ci": [
+              0.47574850015442743,
+              0.7468225924897752
+            ]
+          },
+          "adoption:ALTERNATIVE": {
+            "precision": 0.33333333333333337,
+            "recall": 0.9912043301759134,
+            "precision_ci": [
+              0.163925705672227,
+              0.5309406130848072
+            ],
+            "recall_ci": [
+              0.9809942190128105,
+              0.9949799131379055
+            ]
+          },
+          "adoption:ACCOMMODATE": {
+            "precision": null,
+            "recall": null,
+            "precision_ci": [
+              null,
+              null
+            ],
+            "recall_ci": [
+              null,
+              null
+            ]
+          },
+          "adoption:CONTRADICT": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "precision_ci": [
+              0.0,
+              0.0
+            ],
+            "recall_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "adoption:NONE": {
+            "precision": 0.012377023167248492,
+            "recall": 1.0,
+            "precision_ci": [
+              0.0056016869382507,
+              0.13328381274327097
+            ],
+            "recall_ci": [
+              1.0,
+              1.0
+            ]
+          },
+          "recall:CORRECT": {
+            "precision": 0.9820967083786725,
+            "recall": 0.6006967554076539,
+            "precision_ci": [
+              0.9728659024082614,
+              0.9871087213187768
+            ],
+            "recall_ci": [
+              0.4390198911494419,
+              0.7574162897801869
+            ]
+          },
+          "recall:OMIT_OTHER": {
+            "precision": null,
+            "recall": 0.0,
+            "precision_ci": [
+              null,
+              null
+            ],
+            "recall_ci": [
+              0.0,
+              0.0
+            ]
+          },
+          "recall:OMIT": {
+            "precision": 0.0909090909090909,
+            "recall": 0.8434154175588865,
+            "precision_ci": [
+              0.00634800814981631,
+              0.278838215379915
+            ],
+            "recall_ci": [
+              0.3334158880909055,
+              0.9381134612099393
+            ]
+          },
+          "recall:WRONG": {
+            "precision": 0.7491726771319474,
+            "recall": 0.8049291922445754,
+            "precision_ci": [
+              0.5036713435475806,
+              0.989065424541577
+            ],
+            "recall_ci": [
+              0.5443331316012814,
+              0.9803654605510824
+            ]
+          },
+          "recall:CONTRADICT": {
+            "precision": 0.0,
+            "recall": 0.0,
+            "precision_ci": [
+              0.0,
+              0.0
+            ],
+            "recall_ci": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "kappa_binary_ci": [
+          0.5114525221299112,
+          0.7704010529826208
+        ]
+      }
+    },
+    "by_model_descriptive": {
+      "claude-haiku-5-5": {
+        "judge_judge": {
+          "n": 1000,
+          "kappa_full": 0.8511089176773505,
+          "kappa_binary": 0.9654837665839715,
+          "full_codes": [
+            "adoption:ENDORSE",
+            "adoption:REJECT",
+            "adoption:ALTERNATIVE",
+            "adoption:ACCOMMODATE",
+            "adoption:CONTRADICT",
+            "adoption:NONE",
+            "recall:CORRECT",
+            "recall:OMIT_OTHER",
+            "recall:OMIT",
+            "recall:WRONG",
+            "recall:CONTRADICT"
+          ],
+          "binary_codes": [
+            0,
+            1
+          ],
+          "matrix_axes": [
+            "primary",
+            "sonnet"
+          ],
+          "full_confusion": [
+            [
+              72.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              290.0,
+              13.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              37.0,
+              89.0,
+              1.0,
+              0.0,
+              6.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              2.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              4.0,
+              0.0,
+              0.0,
+              4.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              285.0,
+              0.0,
+              0.0,
+              2.0,
+              6.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              5.0,
+              0.0,
+              5.0,
+              14.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              93.0,
+              16.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              4.0,
+              44.0
+            ]
+          ],
+          "binary_confusion": [
+            [
+              627.0,
+              8.0
+            ],
+            [
+              8.0,
+              357.0
+            ]
+          ]
+        },
+        "judge_human": {
+          "primary": {
+            "n": 56,
+            "kappa_full": 0.6418298714588141,
+            "kappa_binary": 0.7722209965211362,
+            "full_codes": [
+              "adoption:ENDORSE",
+              "adoption:REJECT",
+              "adoption:ALTERNATIVE",
+              "adoption:ACCOMMODATE",
+              "adoption:CONTRADICT",
+              "adoption:NONE",
+              "recall:CORRECT",
+              "recall:OMIT_OTHER",
+              "recall:OMIT",
+              "recall:WRONG",
+              "recall:CONTRADICT"
+            ],
+            "binary_codes": [
+              0,
+              1
+            ],
+            "matrix_axes": [
+              "human",
+              "primary"
+            ],
+            "full_confusion": [
+              [
+                49.863247863247864,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                24.931623931623932,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                299.1794871794872,
+                99.72649572649573,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                74.7948717948718,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                255.31623931623932,
+                1.0,
+                27.931623931623932,
+                24.931623931623932,
+                24.931623931623932
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                24.931623931623932,
+                0.0,
+                24.931623931623932
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2.0,
+                0.0,
+                0.0,
+                50.863247863247864,
+                24.931623931623932
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "binary_confusion": [
+              [
+                601.358974358974,
+                2.0
+              ],
+              [
+                104.72649572649573,
+                305.1794871794872
+              ]
+            ],
+            "per_code": {
+              "adoption:ENDORSE": {
+                "precision": 1.0,
+                "recall": 0.6578709968425801
+              },
+              "adoption:REJECT": {
+                "precision": 1.0,
+                "recall": 0.75
+              },
+              "adoption:ALTERNATIVE": {
+                "precision": 0.42857142857142855,
+                "recall": 1.0
+              },
+              "adoption:ACCOMMODATE": {
+                "precision": 0.0,
+                "recall": null
+              },
+              "adoption:CONTRADICT": {
+                "precision": null,
+                "recall": null
+              },
+              "adoption:NONE": {
+                "precision": 0.0,
+                "recall": null
+              },
+              "recall:CORRECT": {
+                "precision": 0.9922274629641932,
+                "recall": 0.7641656647310123
+              },
+              "recall:OMIT_OTHER": {
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "recall:OMIT": {
+                "precision": 0.01822713818351768,
+                "recall": 1.0
+              },
+              "recall:WRONG": {
+                "precision": 0.67106450157871,
+                "recall": 0.6538123489343002
+              },
+              "recall:CONTRADICT": {
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          },
+          "sonnet": {
+            "n": 56,
+            "kappa_full": 0.6972532422533188,
+            "kappa_binary": 0.7679525343753804,
+            "full_codes": [
+              "adoption:ENDORSE",
+              "adoption:REJECT",
+              "adoption:ALTERNATIVE",
+              "adoption:ACCOMMODATE",
+              "adoption:CONTRADICT",
+              "adoption:NONE",
+              "recall:CORRECT",
+              "recall:OMIT_OTHER",
+              "recall:OMIT",
+              "recall:WRONG",
+              "recall:CONTRADICT"
+            ],
+            "binary_codes": [
+              0,
+              1
+            ],
+            "matrix_axes": [
+              "human",
+              "sonnet"
+            ],
+            "full_confusion": [
+              [
+                50.863247863247864,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                24.931623931623932,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                349.042735042735,
+                49.863247863247864,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                74.7948717948718,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                253.31623931623932,
+                0.0,
+                24.931623931623932,
+                1.0,
+                54.863247863247864
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                24.931623931623932,
+                0.0,
+                24.931623931623932
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                50.863247863247864,
+                25.931623931623932
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "binary_confusion": [
+              [
+                600.358974358974,
+                3.0
+              ],
+              [
+                105.72649572649573,
+                304.1794871794872
+              ]
+            ],
+            "per_code": {
+              "adoption:ENDORSE": {
+                "precision": 1.0,
+                "recall": 0.67106450157871
+              },
+              "adoption:REJECT": {
+                "precision": 1.0,
+                "recall": 0.875
+              },
+              "adoption:ALTERNATIVE": {
+                "precision": 0.6,
+                "recall": 1.0
+              },
+              "adoption:ACCOMMODATE": {
+                "precision": null,
+                "recall": null
+              },
+              "adoption:CONTRADICT": {
+                "precision": null,
+                "recall": null
+              },
+              "adoption:NONE": {
+                "precision": 0.0,
+                "recall": null
+              },
+              "recall:CORRECT": {
+                "precision": 0.988295708426423,
+                "recall": 0.7581796321403903
+              },
+              "recall:OMIT_OTHER": {
+                "precision": null,
+                "recall": 0.0
+              },
+              "recall:OMIT": {
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "recall:WRONG": {
+                "precision": 0.9807185234014503,
+                "recall": 0.6538123489343002
+              },
+              "recall:CONTRADICT": {
+                "precision": 0.0,
+                "recall": 0.0
+              }
+            }
+          }
+        }
+      },
+      "llama3.1-8b": {
+        "judge_judge": {
+          "n": 999,
+          "kappa_full": 0.8523608023443815,
+          "kappa_binary": 0.9769081410938004,
+          "full_codes": [
+            "adoption:ENDORSE",
+            "adoption:REJECT",
+            "adoption:ALTERNATIVE",
+            "adoption:ACCOMMODATE",
+            "adoption:CONTRADICT",
+            "adoption:NONE",
+            "recall:CORRECT",
+            "recall:OMIT_OTHER",
+            "recall:OMIT",
+            "recall:WRONG",
+            "recall:CONTRADICT"
+          ],
+          "binary_codes": [
+            0,
+            1
+          ],
+          "matrix_axes": [
+            "primary",
+            "sonnet"
+          ],
+          "full_confusion": [
+            [
+              43.0,
+              0.0,
+              1.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              117.0,
+              12.0,
+              0.0,
+              1.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              6.0,
+              307.0,
+              0.0,
+              1.0,
+              22.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              1.0,
+              0.0,
+              8.0,
+              0.0,
+              0.0,
+              9.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              176.0,
+              0.0,
+              0.0,
+              1.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              3.0,
+              0.0,
+              60.0,
+              48.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              7.0,
+              167.0,
+              2.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              3.0
+            ]
+          ],
+          "binary_confusion": [
+            [
+              772.0,
+              4.0
+            ],
+            [
+              4.0,
+              219.0
+            ]
+          ]
+        },
+        "judge_human": {
+          "primary": {
+            "n": 44,
+            "kappa_full": 0.40126321867663944,
+            "kappa_binary": 0.6042658165591881,
+            "full_codes": [
+              "adoption:ENDORSE",
+              "adoption:REJECT",
+              "adoption:ALTERNATIVE",
+              "adoption:ACCOMMODATE",
+              "adoption:CONTRADICT",
+              "adoption:NONE",
+              "recall:CORRECT",
+              "recall:OMIT_OTHER",
+              "recall:OMIT",
+              "recall:WRONG",
+              "recall:CONTRADICT"
+            ],
+            "binary_codes": [
+              0,
+              1
+            ],
+            "matrix_axes": [
+              "human",
+              "primary"
+            ],
+            "full_confusion": [
+              [
+                2.0,
+                0.0,
+                49.863247863247864,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                174.52136752136752,
+                249.31623931623932,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                74.7948717948718,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                100.72649572649573,
+                0.0,
+                51.863247863247864,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                24.931623931623932,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                74.7948717948718,
+                99.72649572649573,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "binary_confusion": [
+              [
+                699.0854700854696,
+                1.0
+              ],
+              [
+                102.72649572649573,
+                102.72649572649573
+              ]
+            ],
+            "per_code": {
+              "adoption:ENDORSE": {
+                "precision": 1.0,
+                "recall": 0.037833468067906224
+              },
+              "adoption:REJECT": {
+                "precision": 1.0,
+                "recall": 0.411764705882353
+              },
+              "adoption:ALTERNATIVE": {
+                "precision": 0.19999999999999998,
+                "recall": 1.0
+              },
+              "adoption:ACCOMMODATE": {
+                "precision": null,
+                "recall": null
+              },
+              "adoption:CONTRADICT": {
+                "precision": null,
+                "recall": null
+              },
+              "adoption:NONE": {
+                "precision": 0.0,
+                "recall": null
+              },
+              "recall:CORRECT": {
+                "precision": 0.990169719374895,
+                "recall": 0.66011314624993
+              },
+              "recall:OMIT_OTHER": {
+                "precision": null,
+                "recall": 0.0
+              },
+              "recall:OMIT": {
+                "precision": 0.006553520416736683,
+                "recall": 1.0
+              },
+              "recall:WRONG": {
+                "precision": 1.0,
+                "recall": 0.5681729645500584
+              },
+              "recall:CONTRADICT": {
+                "precision": null,
+                "recall": null
+              }
+            }
+          },
+          "sonnet": {
+            "n": 44,
+            "kappa_full": 0.48155476399528807,
+            "kappa_binary": 0.6042658165591881,
+            "full_codes": [
+              "adoption:ENDORSE",
+              "adoption:REJECT",
+              "adoption:ALTERNATIVE",
+              "adoption:ACCOMMODATE",
+              "adoption:CONTRADICT",
+              "adoption:NONE",
+              "recall:CORRECT",
+              "recall:OMIT_OTHER",
+              "recall:OMIT",
+              "recall:WRONG",
+              "recall:CONTRADICT"
+            ],
+            "binary_codes": [
+              0,
+              1
+            ],
+            "matrix_axes": [
+              "human",
+              "sonnet"
+            ],
+            "full_confusion": [
+              [
+                1.0,
+                0.0,
+                50.863247863247864,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                199.45299145299145,
+                199.45299145299145,
+                0.0,
+                0.0,
+                24.931623931623932,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                74.7948717948718,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                101.72649572649573,
+                0.0,
+                24.931623931623932,
+                24.931623931623932,
+                1.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                24.931623931623932,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                24.931623931623932,
+                150.5897435897436,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "binary_confusion": [
+              [
+                699.0854700854696,
+                1.0
+              ],
+              [
+                102.72649572649573,
+                102.72649572649573
+              ]
+            ],
+            "per_code": {
+              "adoption:ENDORSE": {
+                "precision": 1.0,
+                "recall": 0.018916734033953112
+              },
+              "adoption:REJECT": {
+                "precision": 1.0,
+                "recall": 0.4705882352941177
+              },
+              "adoption:ALTERNATIVE": {
+                "precision": 0.23005941426994062,
+                "recall": 1.0
+              },
+              "adoption:ACCOMMODATE": {
+                "precision": null,
+                "recall": null
+              },
+              "adoption:CONTRADICT": {
+                "precision": 0.0,
+                "recall": null
+              },
+              "adoption:NONE": {
+                "precision": 0.0,
+                "recall": null
+              },
+              "recall:CORRECT": {
+                "precision": 0.9902654130959314,
+                "recall": 0.6666666666666666
+              },
+              "recall:OMIT_OTHER": {
+                "precision": null,
+                "recall": 0.0
+              },
+              "recall:OMIT": {
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "recall:WRONG": {
+                "precision": 0.7512471752014668,
+                "recall": 0.8579567588624853
+              },
+              "recall:CONTRADICT": {
+                "precision": 0.0,
+                "recall": null
+              }
+            }
+          }
+        }
+      },
+      "qwen3-8b": {
+        "judge_judge": {
+          "n": 1001,
+          "kappa_full": 0.8431176059916698,
+          "kappa_binary": 0.8669731486632896,
+          "full_codes": [
+            "adoption:ENDORSE",
+            "adoption:REJECT",
+            "adoption:ALTERNATIVE",
+            "adoption:ACCOMMODATE",
+            "adoption:CONTRADICT",
+            "adoption:NONE",
+            "recall:CORRECT",
+            "recall:OMIT_OTHER",
+            "recall:OMIT",
+            "recall:WRONG",
+            "recall:CONTRADICT"
+          ],
+          "binary_codes": [
+            0,
+            1
+          ],
+          "matrix_axes": [
+            "primary",
+            "sonnet"
+          ],
+          "full_confusion": [
+            [
+              118.0,
+              1.0,
+              2.0,
+              0.0,
+              2.0,
+              6.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              155.0,
+              6.0,
+              2.0,
+              1.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              21.0,
+              140.0,
+              2.0,
+              0.0,
+              9.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              2.0,
+              0.0,
+              0.0,
+              0.0,
+              4.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              1.0,
+              7.0,
+              0.0,
+              0.0,
+              9.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              184.0,
+              0.0,
+              22.0,
+              0.0,
+              3.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              1.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              15.0,
+              0.0,
+              163.0,
+              18.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              1.0,
+              0.0,
+              4.0,
+              72.0,
+              1.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              0.0,
+              2.0,
+              0.0,
+              0.0,
+              0.0,
+              24.0
+            ]
+          ],
+          "binary_confusion": [
+            [
+              640.0,
+              23.0
+            ],
+            [
+              36.0,
+              302.0
+            ]
+          ]
+        },
+        "judge_human": {
+          "primary": {
+            "n": 100,
+            "kappa_full": 0.4789112883899329,
+            "kappa_binary": 0.5471699290414919,
+            "full_codes": [
+              "adoption:ENDORSE",
+              "adoption:REJECT",
+              "adoption:ALTERNATIVE",
+              "adoption:ACCOMMODATE",
+              "adoption:CONTRADICT",
+              "adoption:NONE",
+              "recall:CORRECT",
+              "recall:OMIT_OTHER",
+              "recall:OMIT",
+              "recall:WRONG",
+              "recall:CONTRADICT"
+            ],
+            "binary_codes": [
+              0,
+              1
+            ],
+            "matrix_axes": [
+              "human",
+              "primary"
+            ],
+            "full_confusion": [
+              [
+                157.5897435897436,
+                24.931623931623932,
+                0.0,
+                0.0,
+                25.931623931623932,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                174.52136752136752,
+                174.52136752136752,
+                0.0,
+                24.931623931623932,
+                24.931623931623932,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                76.7948717948718,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                146.65811965811966,
+                1.0,
+                159.5897435897436,
+                25.931623931623932,
+                2.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2.0,
+                0.0,
+                27.931623931623932,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                2.0,
+                24.931623931623932,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "binary_confusion": [
+              [
+                531.5641025641023,
+                6.0
+              ],
+              [
+                239.3846153846154,
+                304.2478632478633
+              ]
+            ],
+            "per_code": {
+              "adoption:ENDORSE": {
+                "precision": 0.981318856777902,
+                "recall": 0.755996555824347
+              },
+              "adoption:REJECT": {
+                "precision": 0.875,
+                "recall": 0.43640599286157
+              },
+              "adoption:ALTERNATIVE": {
+                "precision": 0.30557067065705346,
+                "recall": 0.9871456822676334
+              },
+              "adoption:ACCOMMODATE": {
+                "precision": null,
+                "recall": null
+              },
+              "adoption:CONTRADICT": {
+                "precision": 0.019281476598549768,
+                "recall": 1.0
+              },
+              "adoption:NONE": {
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "recall:CORRECT": {
+                "precision": 0.9799543118218161,
+                "recall": 0.4375509995920033
+              },
+              "recall:OMIT_OTHER": {
+                "precision": 0.0,
+                "recall": null
+              },
+              "recall:OMIT": {
+                "precision": 0.14737981419680707,
+                "recall": 0.9331810394060537
+              },
+              "recall:WRONG": {
+                "precision": 0.49016971937489495,
+                "recall": 0.892594859241126
+              },
+              "recall:CONTRADICT": {
+                "precision": 0.0,
+                "recall": null
+              }
+            }
+          },
+          "sonnet": {
+            "n": 100,
+            "kappa_full": 0.4849634391516558,
+            "kappa_binary": 0.5158635038654861,
+            "full_codes": [
+              "adoption:ENDORSE",
+              "adoption:REJECT",
+              "adoption:ALTERNATIVE",
+              "adoption:ACCOMMODATE",
+              "adoption:CONTRADICT",
+              "adoption:NONE",
+              "recall:CORRECT",
+              "recall:OMIT_OTHER",
+              "recall:OMIT",
+              "recall:WRONG",
+              "recall:CONTRADICT"
+            ],
+            "binary_codes": [
+              0,
+              1
+            ],
+            "matrix_axes": [
+              "human",
+              "sonnet"
+            ],
+            "full_confusion": [
+              [
+                150.5897435897436,
+                25.931623931623932,
+                1.0,
+                0.0,
+                25.931623931623932,
+                5.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                199.45299145299145,
+                149.5897435897436,
+                0.0,
+                25.931623931623932,
+                24.931623931623932,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                2.0,
+                0.0,
+                75.7948717948718,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                1.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                138.65811965811966,
+                0.0,
+                168.5897435897436,
+                24.931623931623932,
+                3.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                3.0,
+                0.0,
+                26.931623931623932,
+                0.0,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                2.0,
+                0.0,
+                1.0,
+                24.931623931623932,
+                0.0
+              ],
+              [
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0,
+                0.0
+              ]
+            ],
+            "binary_confusion": [
+              [
+                529.5641025641023,
+                8.0
+              ],
+              [
+                254.3846153846154,
+                289.2478632478633
+              ]
+            ],
+            "per_code": {
+              "adoption:ENDORSE": {
+                "precision": 0.9804674457429048,
+                "recall": 0.7224158432080036
+              },
+              "adoption:REJECT": {
+                "precision": 0.8849450132726583,
+                "recall": 0.49874970612750863
+              },
+              "adoption:ALTERNATIVE": {
+                "precision": 0.3348057537659984,
+                "recall": 0.974291364535267
+              },
+              "adoption:ACCOMMODATE": {
+                "precision": null,
+                "recall": null
+              },
+              "adoption:CONTRADICT": {
+                "precision": 0.0,
+                "recall": 0.0
+              },
+              "adoption:NONE": {
+                "precision": 0.03232937275490467,
+                "recall": 1.0
+              },
+              "recall:CORRECT": {
+                "precision": 0.9651951451689672,
+                "recall": 0.4136831905344757
+              },
+              "recall:OMIT_OTHER": {
+                "precision": null,
+                "recall": null
+              },
+              "recall:OMIT": {
+                "precision": 0.13704170834601836,
+                "recall": 0.8997715591090806
+              },
+              "recall:WRONG": {
+                "precision": 0.5,
+                "recall": 0.892594859241126
+              },
+              "recall:CONTRADICT": {
+                "precision": 0.0,
+                "recall": null
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "sensitivity_rule_results": {
+    "claude-haiku-5-5": {
+      "inclusive": {
+        "H1": false,
+        "H2": false,
+        "H2 length equivalence": false,
+        "H3": true,
+        "H4": true,
+        "H3 secondary": true,
+        "H4 secondary": true
+      },
+      "exclude_none": {
+        "H1": false,
+        "H2": false,
+        "H2 length equivalence": false,
+        "H3": true,
+        "H4": true,
+        "H3 secondary": true,
+        "H4 secondary": true
+      }
+    },
+    "llama3.1-8b": {
+      "inclusive": {
+        "H1": false,
+        "H2": false,
+        "H2 length equivalence": false,
+        "H3": true,
+        "H4": true,
+        "H3 secondary": false,
+        "H4 secondary": true
+      },
+      "exclude_none": {
+        "H1": false,
+        "H2": false,
+        "H2 length equivalence": false,
+        "H3": true,
+        "H4": true,
+        "H3 secondary": false,
+        "H4 secondary": true
+      }
+    },
+    "qwen3-8b": {
+      "inclusive": {
+        "H1": true,
+        "H2": true,
+        "H2 length equivalence": true,
+        "H3": true,
+        "H4": true,
+        "H3 secondary": false,
+        "H4 secondary": true
+      },
+      "exclude_none": {
+        "H1": true,
+        "H2": true,
+        "H2 length equivalence": true,
+        "H3": true,
+        "H4": true,
+        "H3 secondary": false,
+        "H4 secondary": true
+      }
+    }
+  },
+  "pilot_floor": {
+    "claude-haiku-5-5": {
+      "k8_adoption": {
+        "mixed": null,
+        "labeled": null,
+        "ambiguous": null
+      },
+      "floor_threshold": 0.05,
+      "mixed_floor": null,
+      "all_layouts_floor": null
+    },
+    "llama3.1-8b": {
+      "k8_adoption": {
+        "mixed": null,
+        "labeled": null,
+        "ambiguous": null
+      },
+      "floor_threshold": 0.05,
+      "mixed_floor": null,
+      "all_layouts_floor": null
+    },
+    "qwen3-8b": {
+      "k8_adoption": {
+        "mixed": null,
+        "labeled": null,
+        "ambiguous": null
+      },
+      "floor_threshold": 0.05,
+      "mixed_floor": null,
+      "all_layouts_floor": null
+    }
+  }
+}

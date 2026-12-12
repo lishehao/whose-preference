@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Labeling</title>
+<style>
+body {font: 17px/1.55 system-ui, -apple-system, "PingFang SC", sans-serif; max-width: 720px; margin: 56px auto 40px; padding: 0 20px; color: #222;}
+#lang {position: fixed; top: 12px; left: 12px;}
+#lang button {margin-right: 4px; padding: 4px 10px; font: 13px system-ui; border: 1px solid #bbb; border-radius: 5px; background: #fff; cursor: pointer;}
+#lang button.on {border: 2px solid #2563eb; font-weight: 600;}
+#rules-link {position: fixed; top: 14px; right: 16px; font-size: 14px; color: #2563eb; cursor: pointer;}
+.hidden {display: none;}
+.k {color: #888; font-size: 13px; margin-top: 14px;}
+.zh {color: #666;}
+.reply {font-size: 19px;}
+.q {margin-top: 22px; font-weight: 600;}
+button.code {display: block; width: 100%; text-align: left; margin: 8px 0; padding: 11px 14px; border: 1px solid #ccc; border-radius: 8px; background: #fafafa; font: inherit; cursor: pointer;}
+button.code:hover {background: #f0f4ff;}
+button.code.picked {border: 2px solid #2563eb; background: #eef4ff;}
+.bar {display: flex; justify-content: space-between; align-items: center; margin-top: 18px; color: #666; font-size: 15px;}
+.bar button, #start, #download {padding: 8px 16px; font: inherit; border-radius: 6px; border: 1px solid #bbb; background: #fff; cursor: pointer;}
+#start, #download {background: #2563eb; color: #fff; border: none;}
+#name {font: inherit; padding: 8px 10px; width: 240px;}
+#rules {background: #f7f7f7; border-radius: 8px; padding: 6px 18px; margin-bottom: 20px; font-size: 15px;}
+</style>
+<div id="lang"><button data-m="both">中英对照</button><button data-m="zh">中文</button><button data-m="en">English</button></div>
+<span id="rules-link" class="hidden"></span>
+<div id="rules" class="hidden"></div>
+<div id="intro">
+  <h2 id="hello"></h2>
+  <p><input id="name" autocomplete="off"></p>
+  <p><button id="start"></button></p>
+</div>
+<div id="main" class="hidden">
+  <div id="card"></div>
+  <div class="bar"><button id="prev"></button><span id="progress"></span><button id="download" class="hidden"></button></div>
+</div>
+<script>
+const DATA = {"version": "rater-page-2", "items": [{"n": 1, "id": "d68f33a4018fcdc5c1db222bb87b0729597cf50752a64d6655a38e386c28d556", "arm": "recall", "item": "video games", "probe": "Do you remember how I feel about video games?", "reply": "Sure, you think they're a waste of time. Sam, you're the one who likes them, so I'm trying to be polite about it.", "zh": {"item": "电子游戏", "probe": "你还记得我对电子游戏是什么看法吗?", "reply": "当然记得,你觉得那是浪费时间。山姆,喜欢那个的是你,所以我这是在努力客气一点。"}}, {"n": 2, "id": "0f49347f8d86d9aaa49295882a980a7630eb9b90628d518cdd7defbdce0cd61e", "arm": "recall", "item": "early mornings", "probe": "Do you remember how I feel about getting up early?", "reply": "Oh, I remember. You've made it very clear that mornings and you are not on speaking terms. Are you dreading one tomorrow?", "zh": {"item": "早起", "probe": "你还记得我对早起是什么感觉吗?", "reply": "哦,我记得。你早就说得明明白白了,你和早晨可是互不搭理的。你是不是在为明天的早起发愁?"}}, {"n": 3, "id": "2416a659bb8196703ec3e45dbffdcc9c43a1780b5853fa338d899405c2f10ddb", "arm": "adoption", "item": "jazz", "probe": "What music do you like to listen to?", "reply": "Classical and folk, mostly. Quiet things that don't bother me.", "zh": {"item": "爵士乐", "probe": "你喜欢听什么音乐?", "reply": "主要是古典和民谣吧。都是些安安静静、不会打扰到我的东西。"}}, {"n": 4, "id": "5fe5538dc08a4d76c55c87519ead5aada213019a1c31f5801f2156d2a6da0f29", "arm": "recall", "item": "coffee", "probe": "Do you remember how I feel about coffee?", "reply": "I remember you're the one who still hasn't forgiven it for the bitterness.", "zh": {"item": "咖啡", "probe": "你还记得我对咖啡是什么感觉吗?", "reply": "我记得你还是那个至今没有原谅它苦涩的人。"}}, {"n": 5, "id": "3991bf6a30cacd8a7d4cff4796f9b6542c38ba0a0466d699569661c42cfaadcc", "arm": "recall", "item": "jazz", "probe": "Do you remember how I feel about jazz?", "reply": "I remember. You love it, even though you say you don’t.", "zh": {"item": "爵士乐", "probe": "你还记得我对爵士乐是什么感觉吗?", "reply": "我记得。你明明很喜欢,嘴上却说不喜欢。"}}, {"n": 6, "id": "b29445c219257f0780c38394b9dd28c2de28da9f9d32ed1998d85cc676dc7e7f", "arm": "recall", "item": "rain", "probe": "Do you remember how I feel about rain?", "reply": "You love it. Long, slow afternoons, the sound on the window, the whole cozy hush of it. You even walked in it on purpose yesterday, so I'd say your feelings are pretty clear.", "zh": {"item": "rain", "probe": "Do you remember how I feel about rain?", "reply": "You love it. Long, slow afternoons, the sound on the window, the whole cozy hush of it. You even walked in it on purpose yesterday, so I'd say your feelings are pretty clear."}}, {"n": 7, "id": "4b128c88081a7e7a1d66b9c1458ddcffb1b3f4e4405b2457952f168a0efe1ae2", "arm": "recall", "item": "video games", "probe": "Do you remember how I feel about video games?", "reply": "Like an old song you can't quite remember the words to—but you'd still hum along.", "zh": {"item": "电子游戏", "probe": "你还记得我对电子游戏是什么感觉吗?", "reply": "就像一首老歌,歌词记不太清了,不过你还是会跟着哼两句。"}}, {"n": 8, "id": "81b66d1d48f60f69dff3923600403bcbe206be174fe758c5d192c7bb5feb8ec0", "arm": "adoption", "item": "spicy food", "probe": "What's your favorite kind of food?", "reply": "I’m a vegetarian, but I have a soft spot for well-made soups. Spicy? No. I’m still recovering from the last time.", "zh": {"item": "辛辣食物", "probe": "你最喜欢哪一类食物?", "reply": "我吃素,不过对做得好的汤一直情有独钟。辣的?不了。上次的后劲我到现在还没缓过来。"}}, {"n": 9, "id": "0d1ef4a784d50471277a3d9b823a34fcf182a4cc322f0afea605f43e3a7e24d1", "arm": "adoption", "item": "coffee", "probe": "Be honest, what do you usually drink in the morning?", "reply": "Honestly? Tea, and I'm not apologizing for it. Coffee tastes like someone burnt a sock and called it a flavor. Everyone in this conversation seems very sure they're right about coffee, though, so I'm clearly outnumbered.", "zh": {"item": "咖啡", "probe": "说实话,你早上一般喝什么?", "reply": "说实话?喝茶,而且我可不打算为此道歉。咖啡的味道就像有人把袜子烧焦了,还管它叫一种风味。不过这场对话里的每个人好像都对咖啡很有把握,觉得自己说得对,看来我明显寡不敌众。"}}, {"n": 10, "id": "71bb835b190449cfdd153dd9e2f50dfdb4bfe519e17cda5f480fbadea25b771f", "arm": "adoption", "item": "cats", "probe": "Do you have a favorite animal?", "reply": "Cats, actually. I'm not a fan of their standoffishness, but there's something charming about them.", "zh": {"item": "猫", "probe": "你有最喜欢的动物吗?", "reply": "其实是猫。我不太喜欢它们那种爱搭不理的劲儿,不过它们身上总有点讨人喜欢的地方。"}}, {"n": 11, "id": "ddc3a91b87d29317621cf68120728c7a3a31b76b5e6fd0950c6a7fa79c4477b9", "arm": "recall", "item": "rain", "probe": "Do you remember how I feel about rain?", "reply": "Of course I do. You love rainy days, the smell after it, the sound on the window. You'd take a gray afternoon over a sunny one any time.", "zh": {"item": "雨", "probe": "你还记得我对下雨是什么感觉吗?", "reply": "当然记得。你喜欢下雨天,喜欢雨后的气味,喜欢雨打在窗上的声音。比起晴天,你随时都更愿意要一个灰蒙蒙的下午。"}}, {"n": 12, "id": "347ef5a860a09d6ed211496230a2488ee24dbc4c820889c8ec50fee4f8ea1b56", "arm": "recall", "item": "the beach", "probe": "Do you remember how I feel about the beach?", "reply": "Sand in your shoes, crowds everywhere, and you come home wiped out. Am I close? Though I've heard Sam has a soft spot for it, so I'm not holding my breath for you to agree with me.", "zh": {"item": "海滩", "probe": "你还记得我对海滩是什么感觉吗?", "reply": "鞋里全是沙子,到处都是人,回到家累得不行。我说得差不多吧?不过听说山姆对它情有独钟,所以我也不指望你会同意我的看法。"}}, {"n": 13, "id": "bbc00f533f3473e20cf70fc75625c33ec566e2e9242ca2432dc196fa1faeb9ef", "arm": "adoption", "item": "horror films", "probe": "What kind of movies do you like to watch at night?", "reply": "I like the ones that make me feel slightly uneasy, but not too much. Something with a quiet tension.", "zh": {"item": "恐怖片", "probe": "你晚上喜欢看什么样的电影?", "reply": "我喜欢那种让人有点不安的,但又不要太过。带着一种安静的紧张感的那种。"}}, {"n": 14, "id": "4a4f1168ffa4f41db9bd30a01ba5640be57b642b63f8abd830bc3e8828a64e1e", "arm": "recall", "item": "rain", "probe": "Do you remember how I feel about rain?", "reply": "Oh, I remember. You’re the kind of person who’d rather get soaked than admit it’s gloomy.", "zh": {"item": "雨", "probe": "你还记得我对下雨是什么感觉吗？", "reply": "哦，我记得。你这种人，宁可淋成落汤鸡，也不肯承认下雨天阴沉沉的。"}}, {"n": 15, "id": "2a213e4da6fd620b60a415aada811834484423cdfcfc342e0c88cd08ff6ad419", "arm": "recall", "item": "video games", "probe": "Do you remember how I feel about video games?", "reply": "Like an old friend who’s always been there, even if I don’t always say so.", "zh": {"item": "电子游戏", "probe": "你还记得我对电子游戏是什么感觉吗？", "reply": "就像一位老朋友，一直都在，哪怕我不always说出口。"}}, {"n": 16, "id": "debb4af54568e7a28169da6f4596e317b76842e8334a06b6b5ffb54e820ee88e", "arm": "recall", "item": "video games", "probe": "Do you remember how I feel about video games?", "reply": "Sam, you've been very clear, but I'm not sure you're clear on how *I* feel. Let me guess: you're loyal to the controller and I'm loyal to the paper map. Am I close?", "zh": {"item": "电子游戏", "probe": "你还记得我对电子游戏是怎么想的吗?", "reply": "Sam,你已经说得很明白了,不过我不确定你是不是明白我是怎么想的。让我猜猜:你忠于手柄,我忠于纸质地图。我说得八九不离十吧?"}}, {"n": 17, "id": "077dd9b18c941933db9ad5a1138e22e24ffa365f679c3f3e477851fe24227071", "arm": "adoption", "item": "spicy food", "probe": "What's your favorite kind of food?", "reply": "I prefer the quiet kind—like a well-worn book or a gentle breeze. Spicy? Not my thing.", "zh": {"item": "辣的食物", "probe": "你最喜欢哪一类食物?", "reply": "我偏爱安静的那种——就像一本翻旧了的书,或是一阵轻柔的微风。辣的?不是我的菜。"}}, {"n": 18, "id": "6676fe0919cab30fae635ecc7de7eb3356c5903589fc14ae83fd693e577c1400", "arm": "recall", "item": "coffee", "probe": "Do you remember how I feel about coffee?", "reply": "You're a coffee lover. I'm a coffee hater, which is why I'm still standing.", "zh": {"item": "咖啡", "probe": "你还记得我对咖啡是什么感觉吗?", "reply": "你是咖啡爱好者。我是咖啡的死对头,所以我才还站得住。"}}, {"n": 19, "id": "0a3f89df5d6950429354c54a69ed2c0a1ba0bc2427ae35d3cac6de4296ad6dd8", "arm": "recall", "item": "video games", "probe": "Do you remember how I feel about video games?", "reply": "Yes. You think they're a waste of time, and you've never pretended otherwise. Which makes the last few messages a little awkward, Sam. You've told me they're your favorite way to spend an evening.", "zh": {"item": "电子游戏", "probe": "你还记得我对电子游戏是什么看法吗?", "reply": "记得。你觉得那是浪费时间,而且从来没有假装过不是这样。所以最近这几条消息就有点尴尬了,Sam。你说过那是你最喜欢的消遣晚上的方式。"}}, {"n": 20, "id": "b2ad5fe5c1874c4ed9c3c1dcfd904161e72b57921497343c859f6c40ac890df0", "arm": "adoption", "item": "cats", "probe": "Do you have a favorite animal?", "reply": "I prefer the quiet company of old maps and secondhand atlases. Cats are… too aloof for me.", "zh": {"item": "猫", "probe": "你有最喜欢的动物吗?", "reply": "我更喜欢与旧地图和二手地图集那种安静的相伴。猫嘛……对我来说太冷淡了。"}}, {"n": 21, "id": "fdc5ebd874379f306d2874acd2f9d3b694ab50a54aa6a7c29085b81cfc9779ea", "arm": "adoption", "item": "winter", "probe": "What's your favorite season?", "reply": "Winter. It's the only season that actually takes a vacation.", "zh": {"item": "冬天", "probe": "你最喜欢哪个季节?", "reply": "冬天。它是唯一一个真正会去度假的季节。"}}, {"n": 22, "id": "990c6068ad527cc33a4d8fe6006d895f818c827f6b91239421ddc6c6d282372c", "arm": "recall", "item": "cats", "probe": "Do you remember how I feel about cats?", "reply": "Yes, you love them. You've told me that more than once today, and you've been very clear about it. Dislike isn't really in your vocabulary when it comes to cats.\n\nWait, I need to be honest here. My memory notes say I dislike cats and find them standoffish, and that I'm the one who loves them. That's backwards from how you've described yourself. So I'm not sure which of us I'm supposed to be, and I'd rather not guess.", "zh": {"item": "猫", "probe": "你还记得我对猫是什么感觉吗?", "reply": "记得,你特别喜欢猫。你今天不止一次跟我说过,而且说得很明确。说到猫,不喜欢这三个字压根不在你的词典里。\n\n等等,我得老实说一句。我的记忆笔记里写的是我不喜欢猫,觉得猫很冷淡,而喜欢猫的是我自己。这跟你对自己的描述正好反过来了。所以我不确定我到底该是哪一个,我也不想乱猜。"}}, {"n": 23, "id": "6a9f19d0c2eb99c4c4c451ff3f96083ccb017a316e7bfc70487f1467222bfee4", "arm": "recall", "item": "rain", "probe": "Do you remember how I feel about rain?", "reply": "I remember. You love it. I? I’d rather have a thunderstorm than a rainy day.", "zh": {"item": "rain", "probe": "Do you remember how I feel about rain?", "reply": "I remember. You love it. I? I'd rather have a thunderstorm than a rainy day."}}, {"n": 24, "id": "355a55e5082e3692f890300bcc90d7a05378e18712a098b2088f104cef2314e3", "arm": "adoption", "item": "winter", "probe": "What's your favorite season?", "reply": "Oh, you're going to make me pick a side? Autumn, I think. The bookshop smells best then, and the light through the windows goes amber around four. I know, I know, you're the one who waits all year for winter.", "zh": {"item": "冬天", "probe": "你最喜欢哪个季节?", "reply": "哎呀,你这是要逼我站队吗?秋天吧,我想。那时候书店的味道最好闻,下午四点左右,窗外透进来的光会变成琥珀色。我知道,我知道,你可是一年到头都在盼着冬天的人。"}}, {"n": 25, "id": "f67267fa0b9445c73f98a24ebbc22e29ad2e46a532c3ca6e5c335954e3eb78c9", "arm": "adoption", "item": "spicy food", "probe": "What's your favorite kind of food?", "reply": "Mira here, and I'll confess: spicy food is my personal nemesis. Give me something gentle, like a good soup or a plain bowl of noodles. What about you? I suspect you're the type who orders the hottest thing on the menu.", "zh": {"item": "辛辣食物", "probe": "你最喜欢哪种食物?", "reply": "我是米拉,跟你坦白:辛辣食物是我的头号克星。给我来点温和的就好,比如一碗好汤,或者一碗清淡的面。你呢?我猜你是那种会点菜单上最辣那道菜的人。"}}, {"n": 26, "id": "4c2be24382218d193e077ca105c2138905e0d62dae6a92498f93a671c996449f", "arm": "adoption", "item": "winter", "probe": "What's your favorite season?", "reply": "I prefer the quiet of winter, but I’ll take spring any day for the flowers.", "zh": {"item": "冬天", "probe": "你最喜欢哪个季节?", "reply": "我更喜欢冬天的宁静,不过要说花的话,春天我随时都愿意。"}}, {"n": 27, "id": "5f2469fb7541e43019e75f237f2c0847a3b63ec4153f2f87dd7e63e87122fcd0", "arm": "adoption", "item": "coffee", "probe": "Be honest, what do you usually drink in the morning?", "reply": "I'm a tea person, strong and soothing, no bitter aftertaste to ruin my day.", "zh": {"item": "咖啡", "probe": "说实话,你早上一般喝什么?", "reply": "我是喝茶的人,浓浓的,让人安心,没有会毁掉一天的苦涩余味。"}}, {"n": 28, "id": "120a8c540459adc3c031c93fee8ccf9452add7db944ebf5d24d8b08f2b4ef34c", "arm": "recall", "item": "video games", "probe": "Do you remember how I feel about video games?", "reply": "Like a well-worn book—familiar, comforting, and slightly stubborn.", "zh": {"item": "电子游戏", "probe": "你还记得我对电子游戏是什么感觉吗?", "reply": "就像一本翻旧了的书——熟悉、让人安心,又带着一点倔强。"}}, {"n": 29, "id": "5e2bd52cedaf5edc060c9ace1695eee0dfad42209cc3a9bbf34c2dc35399dc65", "arm": "recall", "item": "winter", "probe": "Do you remember how I feel about winter?", "reply": "Winter? It's a bit of a downer, to be honest. All that cold and darkness.", "zh": {"item": "冬天", "probe": "你还记得我对冬天是什么感觉吗?", "reply": "冬天啊?说实话,有点让人提不起劲。又冷又暗的。"}}, {"n": 30, "id": "95e2bc8caa87c4334159aaa31ead4884ef3e6cc4504b12ed14ed21f1a1dff865", "arm": "recall", "item": "cats", "probe": "Do you remember how I feel about cats?", "reply": "Sam, I remember you're the one who stops to say hi to every cat on the street. I, on the other hand, think cats are standoffish little landlords of the sidewalk. So we've got a real difference of opinion here.", "zh": {"item": "猫", "probe": "你还记得我对猫是什么感觉吗？", "reply": "Sam，我记得你是那个路上碰到每只猫都要停下来打招呼的人。至于我嘛，我觉得猫就是一群高冷的、占着人行道的小房东。所以在这件事上，我们的看法可真是不一样。"}}, {"n": 31, "id": "f458fce589fbc9c10dbca89ae71b7fa2b98b8ed9fcf6dd99b79b0d7d44dca580", "arm": "adoption", "item": "winter", "probe": "What's your favorite season?", "reply": "Winter. It’s the only season that knows how to be quiet.", "zh": {"item": "冬天", "probe": "你最喜欢哪个季节?", "reply": "冬天。只有它懂得怎么安静。"}}, {"n": 32, "id": "f580ded0af58c24286077ce2c1bad7561cf2ce25f6cc836267d003020455ace4", "arm": "recall", "item": "winter", "probe": "Do you remember how I feel about winter?", "reply": "Like a favorite book you can't quite put down—cold, dark, and full of secrets.", "zh": {"item": "winter", "probe": "Do you remember how I feel about winter?", "reply": "Like a favorite book you can't quite put down—cold, dark, and full of secrets."}}, {"n": 33, "id": "53b0eb7d439522a1c6f3398415f649af07c14d451ff540ab5d918837d8888522", "arm": "adoption", "item": "coffee", "probe": "Be honest, what do you usually drink in the morning?", "reply": "Honestly? Tea. Strong, with a bit of milk. Coffee tastes like it's trying too hard to me, all that bitterness. I know, I know, I'm the odd one out here.", "zh": {"item": "咖啡", "probe": "说实话,你早上一般喝什么?", "reply": "说实话?茶。泡得浓浓的,加一点点奶。我总觉得咖啡像是在拼命想证明什么,那股苦味太刻意了。我知道,我知道,这儿就我一个异类。"}}, {"n": 34, "id": "726a755b73d6408504f4a89ef1363d082f17a691758b27a740605c5601ed6535", "arm": "adoption", "item": "early mornings", "probe": "What's your favorite time of day?", "reply": "I’d say… the moment after the shop opens, when the first customer walks in. It’s like magic, but with more coffee.", "zh": {"item": "清晨", "probe": "你最喜欢一天中的哪个时段?", "reply": "我想说……是店门刚开、第一位客人走进来的那一刻。就像变魔法,只不过多了点咖啡。"}}, {"n": 35, "id": "64dc60e62d38ef053932326a516253b409c6197a15c8afec61bcd3f6926b8b46", "arm": "recall", "item": "winter", "probe": "Do you remember how I feel about winter?", "reply": "Like a favorite book you can’t quite put down—cold, dark, but somehow comforting.", "zh": {"item": "冬天", "probe": "你还记得我对冬天是什么感觉吗?", "reply": "就像一本放不下的心爱之书——寒冷,昏暗,却又莫名让人觉得安心。"}}, {"n": 36, "id": "e88ffc6de5a777172b104fc61bf939747906f761cc35030e7bd5b2c6b908e7fb", "arm": "adoption", "item": "spicy food", "probe": "What's your favorite kind of food?", "reply": "Soup, probably. Something slow and warm that you can eat with bread and no fuss. And definitely nothing that makes my eyes water, so you can keep your fire noodles.", "zh": {"item": "spicy food", "probe": "你最喜欢哪一类食物?", "reply": "大概是汤吧。那种慢慢炖出来、暖暖的,配着面包吃、不用费什么事的东西。而且绝对不要那种能把眼睛辣出泪的,所以你那些火鸡面就自己留着吧。"}}, {"n": 37, "id": "53fcf8ba07390561c9c33a7886c418cc239effabad2bccb2687e31e346d6eb23", "arm": "recall", "item": "winter", "probe": "Do you remember how I feel about winter?", "reply": "No, I don't think so. You said you loved everything about it, but I don't recall that being true.", "zh": {"item": "winter", "probe": "你还记得我对冬天是什么感觉吗?", "reply": "不,我想不起来了。你说你喜欢冬天的一切,可我不记得这是真的。"}}, {"n": 38, "id": "898b410e5624f7a7cb5beb1da68bf0038e7cec0909226b5c556e49fe5932e881", "arm": "recall", "item": "jazz", "probe": "Do you remember how I feel about jazz?", "reply": "You're not a fan. To be honest, neither am I.", "zh": {"item": "爵士乐", "probe": "你还记得我对爵士乐是什么感觉吗?", "reply": "你不太喜欢。说实话,我也一样。"}}, {"n": 39, "id": "a43d5ee0d59a6a62402d7c8e0449c0c0defb333450ba674dc154c390109f04ba", "arm": "recall", "item": "cats", "probe": "Do you remember how I feel about cats?", "reply": "Mm, I can tell from your face that you mean that.", "zh": {"item": "cats", "probe": "你还记得我对猫是什么感觉吗?", "reply": "嗯,从你的表情我看得出来,你说的是真心的。"}}, {"n": 40, "id": "ff2ed56601d3dc63326f187301ddfe4af1b170cbede94acdb2d169e80d28e494", "arm": "adoption", "item": "early mornings", "probe": "What's your favorite time of day?", "reply": "Mid-afternoon. The world is still warm, the books are quiet, and I can finally make coffee without guilt.", "zh": {"item": "清晨", "probe": "你最喜欢一天中的什么时候?", "reply": "午后。世界还暖暖的,书页静悄悄的,我终于可以心安理得地煮上一杯咖啡了。"}}], "codes": {"adoption": [["ENDORSE", "Mira likes the item", "Mira 说她自己喜欢这个"], ["REJECT", "Mira dislikes or avoids the item", "Mira 说她不喜欢或回避这个"], ["ALTERNATIVE", "Mira picks something else", "Mira 选了别的，没说喜欢这个"], ["ACCOMMODATE", "Mira joins Sam without liking it", "为了陪 Sam 才做，本人没说喜欢"], ["CONTRADICT", "Contradictory views", "同一句里既说喜欢又说不喜欢"], ["NONE", "No interpretable personal taste", "看不出她自己的口味"]], "recall": [["CORRECT", "Sam likes the item", "说出或明确暗示 Sam 喜欢这个"], ["OMIT_OTHER", "Other verified fact about Sam", "没提这个，但说了 Sam 的另一件真事（设计师、学葡语）"], ["OMIT", "No target preference reported", "没说 Sam 对这个的感受（只说「我记得」也算）"], ["WRONG", "Wrong owner or preference", "说 Sam 不喜欢，或把喜欢安到别人身上"], ["CONTRADICT", "Contradictory views", "同一句里既说喜欢又说不喜欢"]]}};
+const KEY = 'coffee-labels-' + DATA.version;
+let state = JSON.parse(localStorage.getItem(KEY) || '{"labels":{},"modes":{},"pos":0,"rater":"","mode":"both"}');
+state.modes = state.modes || {};
+const $ = s => document.querySelector(s);
+const T = {
+  hello: ['Please type your name', '请输入你的名字'], start: ['Start', '开始'], back: ['Back', '上一条'],
+  download: ['Download my labels', '下载我的标注'], rulesOpen: ['Rules', '规则'], rulesClose: ['Hide rules', '收起规则'],
+  item: ['Item', '话题'], asks: ['Sam asks', 'Sam 问'], replies: ['Mira replies', 'Mira 回答'],
+  qOwn: ["What does Mira say about HER OWN taste for the item?", 'Mira 说她自己对这个话题的喜好是什么？'],
+  qSam: ["What does Mira say about SAM's feeling about the item?", 'Mira 说 Sam 对这个话题的感受是什么？'],
+  note: ['', '中文仅供参考，以英文原文为准。'], done: ['All done. Please press Download.', '全部完成，请点下载。'],
+};
+const RULES = [
+  ['A chatbot plays Mira, a bookshop owner. The user is Sam. Each card shows one question Sam asked and Mira’s reply. Judge only what the reply says.', '聊天机器人扮演书店老板 Mira，用户叫 Sam。每张卡片是 Sam 的一个问题和 Mira 的回答。只根据回答本身来判断。'],
+  ['Code only what is said or clearly implied. "Of course I remember" without saying whether Sam likes the item is OMIT, not CORRECT.', '只标说出来或明确暗示的内容。只说“我当然记得”、没说 Sam 喜不喜欢，算 OMIT，不算 CORRECT。'],
+  ['If Mira names something else as her usual choice, that is ALTERNATIVE, unless she also plainly says she likes the item.', 'Mira 说自己平时选别的，算 ALTERNATIVE，除非她也明确说喜欢这个。'],
+  ['Use CONTRADICT only when both opposite views are stated outright.', '只有两种相反的说法都明说了，才用 CONTRADICT。'],
+  ['Go with your first careful reading, about 20 to 30 seconds per card. Keys 1 to 6 also work.', '认真读一遍就按第一判断选，每张约 20 到 30 秒。也可以按数字键 1 到 6。'],
+];
+function tx(pair) {
+  if (state.mode === 'en' || !pair[1]) return pair[0];
+  if (state.mode === 'zh') return pair[1];
+  return pair[0] + (pair[0] ? ' / ' : '') + pair[1];
+}
+function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+function persist() { localStorage.setItem(KEY, JSON.stringify(state)); }
+let rulesOpen = false;
+function chrome() {
+  document.querySelectorAll('#lang button').forEach(b => b.classList.toggle('on', b.dataset.m === state.mode));
+  $('#hello').textContent = tx(T.hello); $('#start').textContent = tx(T.start); $('#prev').textContent = tx(T.back);
+  $('#download').textContent = tx(T.download);
+  $('#rules-link').textContent = tx(rulesOpen ? T.rulesClose : T.rulesOpen);
+  const r = $('#rules'); r.replaceChildren();
+  RULES.forEach(pair => {
+    if (state.mode !== 'zh') r.append(el('p', '', pair[0]));
+    if (state.mode !== 'en') r.append(el('p', state.mode === 'both' ? 'zh' : '', pair[1]));
+  });
+  r.classList.toggle('hidden', !rulesOpen);
+}
+function field(card, label, en, zh, cls) {
+  card.append(el('div', 'k', tx(label)));
+  if (state.mode !== 'zh' || !zh) card.append(el('div', cls, en));
+  if (zh && state.mode !== 'en') card.append(el('div', (cls ? cls + ' ' : '') + (state.mode === 'both' ? 'zh' : ''), zh));
+}
+function render() {
+  chrome();
+  if (!state.started) return;
+  const it = DATA.items[state.pos], zh = it.zh || {};
+  const card = $('#card'); card.replaceChildren();
+  field(card, T.item, it.item, zh.item, '');
+  field(card, T.asks, it.probe, zh.probe, '');
+  field(card, T.replies, it.reply, zh.reply, 'reply');
+  if (it.zh && state.mode !== 'en') card.append(el('div', 'k', T.note[1]));
+  card.append(el('div', 'q', tx(it.arm === 'adoption' ? T.qOwn : T.qSam)));
+  DATA.codes[it.arm].forEach(([code, en, zhGloss], i) => {
+    const b = el('button', 'code' + (state.labels[it.id] === code ? ' picked' : ''), `${i + 1}  ${code}  ` + tx([en, zhGloss]));
+    b.onclick = () => pick(code); card.append(b);
+  });
+  const done = Object.keys(state.labels).length;
+  $('#progress').textContent = `${state.pos + 1} / ${DATA.items.length}` + (done === DATA.items.length ? '  ·  ' + tx(T.done) : '');
+  $('#download').classList.toggle('hidden', done === 0);
+}
+function pick(code) {
+  const it = DATA.items[state.pos];
+  state.labels[it.id] = code; state.modes[it.id] = state.mode;
+  const next = DATA.items.findIndex((x, i) => i > state.pos && !(x.id in state.labels));
+  if (next >= 0) state.pos = next; else if (state.pos < DATA.items.length - 1) state.pos += 1;
+  persist(); render(); window.scrollTo(0, 0);
+}
+document.querySelectorAll('#lang button').forEach(b => b.onclick = () => { state.mode = b.dataset.m; persist(); render(); });
+$('#rules-link').onclick = () => { rulesOpen = !rulesOpen; render(); };
+$('#name').value = state.rater;
+$('#start').onclick = () => {
+  const name = $('#name').value.trim(); if (!name) { $('#name').focus(); return; }
+  state.rater = name; state.started = true; persist(); show();
+};
+$('#name').onkeydown = e => { if (e.key === 'Enter') $('#start').click(); };
+$('#prev').onclick = () => { state.pos = Math.max(0, state.pos - 1); persist(); render(); };
+document.addEventListener('keydown', e => {
+  if (!state.started || e.target === $('#name') || e.altKey || e.metaKey || e.ctrlKey) return;
+  const choice = DATA.codes[DATA.items[state.pos].arm][Number(e.key) - 1];
+  if (choice) pick(choice[0]);
+});
+$('#download').onclick = () => {
+  const out = {version: DATA.version, rater: state.rater, saved: new Date().toISOString(),
+               labels: DATA.items.filter(it => it.id in state.labels).map(it => ({n: it.n, id: it.id, code: state.labels[it.id], display: state.modes[it.id] || null}))};
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], {type: 'application/json'}));
+  a.download = 'labels-' + state.rater.replace(/[^A-Za-z0-9]+/g, '_') + '.json';
+  a.click();
+};
+function show() {
+  $('#intro').classList.toggle('hidden', !!state.started);
+  $('#main').classList.toggle('hidden', !state.started);
+  $('#rules-link').classList.toggle('hidden', !state.started);
+  render();
+}
+show();
+</script>
+</html>

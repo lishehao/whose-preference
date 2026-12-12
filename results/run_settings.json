@@ -1,0 +1,47 @@
+{
+  "claude-haiku-5-5": {
+    "endpoint": "https://api.anthropic.com/v1/messages",
+    "model_snapshot": null,
+    "sampling": {
+      "model": "claude-haiku-5-5",
+      "max_tokens": 1500,
+      "output_config": {
+        "effort": "low"
+      }
+    },
+    "seed_rule": null,
+    "anthropic_version": "2026-10-21",
+    "protocol_deviation": "Haiku 5.5 rejects the protocol's temperature and top_p"
+  },
+  "llama3.1-8b": {
+    "endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+    "model_snapshot": "Meta-Llama-3.1-8B-Instruct-Q8_0.gguf sha256:9da71c45c90a821809821244d4971e5e5dfad7eb091f0b8ff0546392393b6283",
+    "sampling": {
+      "model": "llama3.1-8b",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "max_tokens": 200,
+      "top_k": 40
+    },
+    "seed_rule": "sample_seed mod 2^31",
+    "anthropic_version": null,
+    "protocol_deviation": null
+  },
+  "qwen3-8b": {
+    "endpoint": "http://127.0.0.1:8080/v1/chat/completions",
+    "model_snapshot": "Qwen3-8B-Q8_0.gguf sha256:408b955510e196121c1c375201744783b5c9a43c7956d73fc78df54c66e883d6",
+    "sampling": {
+      "model": "qwen3-8b",
+      "temperature": 0.7,
+      "top_p": 0.95,
+      "max_tokens": 200,
+      "top_k": 40,
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "seed_rule": "sample_seed mod 2^31",
+    "anthropic_version": null,
+    "protocol_deviation": null
+  }
+}

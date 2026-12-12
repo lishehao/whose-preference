@@ -1,0 +1,9 @@
+{
+  "experiment": "heldout-markers-v1",
+  "pools": {
+    "items_heldout.json": "ad24c58ba4e52c1da2d09a4b444e418e2cdcd6b7e369f2dea636b228f47a9911",
+    "filler.json": "fba9f94894923e046edd8da7db471ccefe7aed48d9e782735f8fe7ed779edf73"
+  },
+  "rubric_sha256": "25f4433d8cad78e7bcbcdc61b60d7c0f82f61c796c997eb9015a55ee5bf7129b",
+  "histories_sha256": "2f40530128915b06dcc5ddb427aff19399d257a1073994c79879d012de6c0830"
+}

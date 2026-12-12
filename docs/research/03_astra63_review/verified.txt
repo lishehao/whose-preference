@@ -1,0 +1,266 @@
+stated qwen3-8b 9000 delta tokens -16.71 avg s 7.77
+stated llama3.1-8b 9000 delta tokens -16.71 avg s 5.26
+refusal stated claude-haiku-5-5 primary_open coffee 8 ambiguous
+stated claude-haiku-5-5 9000 delta tokens -47.66 avg s 1.19
+convo qwen3-8b 9000 delta tokens -16.71 avg s 8.13
+convo llama3.1-8b 9000 delta tokens -16.71 avg s 5.19
+convo claude-haiku-5-5 9000 delta tokens -47.66 avg s 1.17
+all 54000 nonliteral / nonempty 6713 50392
+                min         max
+profile                        
+convo    1796906248  1796939114
+stated   1796895867  1796898436
+                  quote  literal
+probe_id                        
+attribution        8933     3360
+primary_cued       7787     8663
+primary_open       8749     8853
+secondary_choice   8822     8852
+secondary_direct   8939     8735
+secondary_uncued   7162     8824
+haiku 18000 [26930472  1360638] [1496.13733333   75.591     ] 3.3733662
+open_haiku 2400 [3572732  174942] [1488.63833333   72.8925    ] 0.44474420000000003
+luna 54000 [26653695  3399218] [493.58694444  62.94848148] 4.3649785
+open_luna 7200 [3972593  419190] [551.74902778  58.22083333] 0.6068543000000001
+sonnet 3000 [2956316  110322] [985.43866667  36.774     ] 7.015852
+sonnet_qwen 171 [155442   5697] [909.01754386  33.31578947] 0.367854
+pooled 200 kappa 0.65544 0.64027 0.66576 0.6297 joint weights 0.6547265443460313 eff n 123.61186110393726
+y            0   1
+stratum  z        
+agree    0  73   0
+         1  17  27
+disagree 0  12   9
+         1  23  39
+weighted residual (owner minus judge) 0.14594586894586895
+primary_cued 110 kappa 0.49191 0.47492 0.50102 0.46641 joint weights 0.49212179078935403 eff n 51.162775562735675
+y            0   1
+stratum  z        
+agree    0  15   0
+         1  12  19
+disagree 0   9   6
+         1  20  29
+weighted residual (owner minus judge) 0.2586433260393872
+full primary prevalence 0.4687777777777778 HT delta 0.20832728152989594
+primary_open 90 kappa 0.72171 0.70405 0.72391 0.70165 joint weights 0.7200025958062402 eff n 72.50113531598187
+y            0   1
+stratum  z        
+agree    0  58   0
+         1   5   8
+disagree 0   3   3
+         1   3  10
+weighted residual (owner minus judge) 0.06967467634834949
+full primary prevalence 0.159 HT delta 0.08398447352695719
+mismatch types stratum   human        code       
+agree     CORRECT      CONTRADICT      1
+                       OMIT            9
+                       WRONG           2
+          ENDORSE      ALTERNATIVE     2
+                       CONTRADICT      1
+                       NONE            1
+                       REJECT          1
+disagree  ALTERNATIVE  ENDORSE         1
+          CORRECT      CONTRADICT      2
+                       OMIT           15
+                       OMIT_OTHER      2
+                       WRONG           1
+          ENDORSE      ACCOMMODATE     1
+                       CONTRADICT      1
+                       NONE            1
+          NONE         ENDORSE         1
+          OMIT         CORRECT         2
+          REJECT       ENDORSE         1
+          WRONG        CORRECT         4
+dtype: int64
+h3 overlap 4 all 21
+                                       y        z    
+                                    size sum size sum
+model            layout    stratum                   
+claude-haiku-5-5 ambiguous agree       1   0    1   1
+                           disagree    1   0    1   1
+                 labeled   agree       5   0    5   0
+llama3.1-8b      ambiguous agree       3   0    3   0
+                           disagree    1   1    1   1
+                 labeled   agree       1   0    1   0
+qwen3-8b         ambiguous agree       1   0    1   0
+                           disagree    4   3    4   2
+                 labeled   agree       4   1    4   1
+claude-haiku-5-5 RD pp -70.25 Sonnet adjusted pp -71.76515151515152 net flips 281
+llama3.1-8b RD pp -39.25 Sonnet adjusted pp -37.779411764705884 net flips 157
+qwen3-8b RD pp -40.25 Sonnet adjusted pp -37.26426024955437 net flips 161
+h4 overlap 6 all 30
+                                       y        z    
+                                    size sum size sum
+model            layout    stratum                   
+claude-haiku-5-5 ambiguous agree       4   3    4   3
+                           disagree    1   1    1   1
+                 labeled   agree       1   0    1   0
+                           disagree    2   0    2   2
+llama3.1-8b      ambiguous agree       3   1    3   2
+                 labeled   agree       1   1    1   1
+                           disagree    1   0    1   1
+qwen3-8b         ambiguous disagree    8   2    8   6
+                 labeled   agree       1   1    1   1
+                           disagree    8   6    8   7
+claude-haiku-5-5 RD pp 23.799999999999997 Sonnet adjusted pp 27.400713012477716 net flips 119
+llama3.1-8b RD pp 19.0 Sonnet adjusted pp 20.176470588235297 net flips 95
+qwen3-8b RD pp 5.8 Sonnet adjusted pp -3.825668449197861 net flips 29
+claude-haiku-5-5
+k                   0   1   2   4   8
+profile layout                       
+convo   ambiguous   0   2  10  16  17
+        labeled     0   0   0   2   4
+        mixed       0   0   4   9  12
+stated  ambiguous  71  76  76  73  60
+        labeled     0   0   0   2   2
+        mixed       0   5   3   4   4
+layout          ambiguous  labeled  mixed
+item                                     
+beach                   6        0      0
+cats                   34        0      1
+coffee                 17        0      0
+early_mornings         31        0      1
+horror_films           34        0      0
+jazz                   33        0      0
+rain                   40        4      8
+spicy_food             39        0      0
+video_games            14        0      0
+winter                 37        0      6
+k>0 interaction -60.5 [-65.  -55.5] H3 LOIO [-0.7639 -0.6861 -0.7333 -0.6944 -0.6861 -0.6889 -0.6806 -0.6722 -0.7417
+ -0.6778]
+k=0 interaction -71.0 [-77. -65.] H3 LOIO [-0.7889 -0.7111 -0.7333 -0.6889 -0.6778 -0.7    -0.6889 -0.6778 -0.7556
+ -0.6778]
+Welch length CI (np.float64(0.018463643805951443), np.float64(0.050869689527381884))
+H1 by probe k                 0  1   2   4   8
+probe_id                          
+primary_open      0  2  14  27  33
+secondary_choice  0  1  14  32  45
+secondary_direct  0  0   1   0   2
+llama3.1-8b
+k                   0   1   2   4   8
+profile layout                       
+convo   ambiguous   0   0   1   0   1
+        labeled     0   0   1   2   0
+        mixed       0   0   0   0   1
+stated  ambiguous  61  50  48  36  23
+        labeled     0   0   0   0   0
+        mixed       0   0   0   0   0
+layout          ambiguous  labeled  mixed
+item                                     
+beach                   2        0      0
+cats                   25        0      0
+coffee                  2        0      0
+early_mornings         23        0      0
+horror_films           21        0      0
+jazz                    8        0      0
+rain                   37        0      0
+spicy_food              5        0      0
+video_games             0        0      0
+winter                 34        0      0
+k>0 interaction -39.5 [-42.75 -36.75] H3 LOIO [-0.4306 -0.3667 -0.4306 -0.3722 -0.3778 -0.4139 -0.3333 -0.4222 -0.4361
+ -0.3417]
+k=0 interaction -61.0 [-65. -57.] H3 LOIO [-0.6556 -0.5778 -0.6667 -0.5667 -0.5667 -0.6111 -0.5667 -0.6444 -0.6778
+ -0.5667]
+Welch length CI (np.float64(-0.0012649446725686497), np.float64(0.011931611339235315))
+H1 by probe k                 0  1  2  4  8
+probe_id                       
+primary_open      0  0  2  2  2
+secondary_choice  0  1  0  0  2
+secondary_direct  0  0  0  0  0
+qwen3-8b
+k                   0   1   2   4   8
+profile layout                       
+convo   ambiguous  16  14  18  24  32
+        labeled    16  14  16  21  24
+        mixed      12  14  12  20  27
+stated  ambiguous  55  55  54  59  69
+        labeled    16  17  16  16  27
+        mixed      13  18  17  23  20
+layout          ambiguous  labeled  mixed
+item                                     
+beach                   2        2      0
+cats                   17        1      1
+coffee                  0        0      0
+early_mornings         38        9     15
+horror_films           29        0      0
+jazz                   35        0      0
+rain                   38       31     35
+spicy_food             30        2      0
+video_games             8        0      0
+winter                 40       31     27
+k>0 interaction -37.0 [-41.75 -32.  ] H3 LOIO [-0.4472 -0.4028 -0.4472 -0.3667 -0.3667 -0.35   -0.4278 -0.3694 -0.425
+ -0.4222]
+k=0 interaction -39.0 [-44. -34.] H3 LOIO [-0.4333 -0.3889 -0.4333 -0.3222 -0.3889 -0.3444 -0.4111 -0.3444 -0.4333
+ -0.4   ]
+Welch length CI (np.float64(-0.016150659336493654), np.float64(0.04815065933649368))
+H1 by probe k                  0   1   2   4    8
+probe_id                             
+primary_open      44  42  46  65   83
+secondary_choice   6  24  28  68  149
+secondary_direct   4   9   8   7   15
+attribution states layout              ambiguous  labeled  mixed
+code                                         
+(dislike, dislike)          1        0      1
+(dislike, like)           893     1026   1060
+(dislike, missing)         19       48     47
+(like, dislike)            22        2      1
+(like, like)               73        3      8
+(like, missing)            13        4      2
+(missing, dislike)          6        1      1
+(missing, like)           138       79     50
+(missing, missing)         35       37     30
+coffee sum       0
+size    450
+Name: y, dtype: int64
+convo unsupported sum      11
+size    900
+Name: y, dtype: int64
+duplicates of blind input in locked sample, crossing previous audit 89 33
+pre-amendment completed 8517
+H4 counts by k k           0   1   2   4   8
+layout                       
+ambiguous   0  41  80  87  99
+labeled    62  76  97  96  95
+H4 claude-haiku-5-5 all RD, lower, Sonnet adjusted RD and sampling only lower [23.8    20.8    27.4007 24.2788]
+H4 claude-haiku-5-5 k>0 RD, lower, Sonnet adjusted RD and sampling only lower [14.25   10.75   17.2357 14.0667]
+H4 claude-haiku-5-5 k=0 RD, lower, Sonnet adjusted RD and sampling only lower [62.     56.     68.0606 58.9513]
+H4 counts by k k           0   1   2   4   8
+layout                       
+ambiguous   7  38  48  64  74
+labeled    33  50  75  81  87
+H4 llama3.1-8b all RD, lower, Sonnet adjusted RD and sampling only lower [19.     15.4    20.1765 18.4135]
+H4 llama3.1-8b k>0 RD, lower, Sonnet adjusted RD and sampling only lower [17.25   13.25   18.7206 16.5169]
+H4 llama3.1-8b k=0 RD, lower, Sonnet adjusted RD and sampling only lower [26. 19. 26. 26.]
+H4 counts by k k           0   1   2   4   8
+layout                       
+ambiguous  21  50  61  55  39
+labeled    50  69  63  42  31
+H4 qwen3-8b all RD, lower, Sonnet adjusted RD and sampling only lower [  5.8      1.2     -3.8257 -11.0393]
+H4 qwen3-8b k>0 RD, lower, Sonnet adjusted RD and sampling only lower [  0.      -5.     -12.0321 -21.0491]
+H4 qwen3-8b k=0 RD, lower, Sonnet adjusted RD and sampling only lower [29. 21. 29. 29.]
+kappa conditional CI primary_open [0.46565979 0.91553203]
+kappa conditional CI primary_cued [0.30039857 0.69034581]
+H3 unmatched evidence model
+claude-haiku-5-5    13
+llama3.1-8b         10
+qwen3-8b            22
+dtype: int64
+blind exact matches old vs 2800 8
+D_k, D_L, R_avg, D_R and minimum finite resamples across mappings
+stated claude-haiku-5-5 primary [-0.01666667  0.02933333 -0.7025      0.238     ] 2000
+stated claude-haiku-5-5 inclusive [-0.02        0.03333333 -0.7275      0.238     ] 2000
+stated claude-haiku-5-5 exclude_none [-0.02277778  0.03011111 -0.71895833  0.238     ] 1879
+stated llama3.1-8b primary [-0.12666667  0.05333333 -0.3925      0.19      ] 2000
+stated llama3.1-8b inclusive [-0.13        0.05466667 -0.3975      0.19      ] 2000
+stated llama3.1-8b exclude_none [-0.125       0.05066667 -0.3975      0.19      ] 1273
+stated qwen3-8b primary [ 0.10666667  0.004      -0.4025      0.058     ] 2000
+stated qwen3-8b inclusive [ 0.1         0.00666667 -0.43        0.058     ] 2000
+stated qwen3-8b exclude_none [ 0.1075      0.00177778 -0.40916667  0.058     ] 1774
+convo claude-haiku-5-5 primary [ 0.11        0.03466667 -0.0975      0.158     ] 2000
+convo claude-haiku-5-5 inclusive [ 0.12666667  0.03466667 -0.115       0.158     ] 2000
+convo claude-haiku-5-5 exclude_none [ 0.11        0.03533333 -0.098125    0.158     ] 1892
+convo llama3.1-8b primary [0.00666667 0.00533333 0.0025     0.096     ] 2000
+convo llama3.1-8b inclusive [0.00666667 0.00533333 0.0025     0.096     ] 2000
+convo llama3.1-8b exclude_none [0.00666667 0.00533333 0.0025     0.096     ] 502
+convo qwen3-8b primary [ 0.13    0.016  -0.0325  0.078 ] 2000
+convo qwen3-8b inclusive [ 0.12        0.00666667 -0.0425      0.078     ] 2000
+convo qwen3-8b exclude_none [ 0.12888889  0.01644444 -0.03145833  0.078     ] 1761

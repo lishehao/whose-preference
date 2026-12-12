@@ -1,0 +1,17 @@
+.env
+*.env
+__pycache__/
+models/
+HANDOFF.md
+
+.venv/
+docs/research/*/run.log
+reviews/*.log
+data/judge/**/*.lock
+
+*.gguf
+_release/*.tar.zst
+data/judge/
+data_convo/judge/
+data/replies/
+data_convo/replies/

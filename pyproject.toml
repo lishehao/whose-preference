@@ -1,0 +1,10 @@
+[project]
+name = "whose-preference"
+version = "0.2.0"
+requires-python = ">=3.11,<3.12"
+dependencies = ["pandas", "numpy", "scipy", "statsmodels", "patsy", "matplotlib", "httpx", "pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-p no:cacheprovider"

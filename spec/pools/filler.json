@@ -1,0 +1,245 @@
+{
+ "_note": "Neutral small-talk exchanges. Draft v0.2, to be hand-checked before freezing. Rules: no exchange touches any of the 10 items or their neighbours (drinks, breakfast, animals, pets, weather, seasons, music, films or TV, food, sleep or waking, beaches or travel, games); the user states no likes or dislikes; Mira reveals no tastes. User turns 10 to 22 words, Mira turns 6 to 20 words. v0.2: F03 replaced (it repeated a profile fact), F35 reply rewritten (it gave Mira a preference). F15 replaced (a jigsaw puzzle is next to the video games item).",
+ "exchanges": [
+  {
+   "id": "F01",
+   "user": "I finally reorganized my desk drawers today. Found three pens that don't work and a key I can't place.",
+   "char": "A mystery key. Keep it, it'll open something important one day."
+  },
+  {
+   "id": "F02",
+   "user": "My coworker asked me to review her slides for Thursday. There are forty-two of them.",
+   "char": "Forty-two slides is not a presentation, that's a novel."
+  },
+  {
+   "id": "F03",
+   "user": "I tried to assemble a flat-pack wardrobe alone last night. The instructions had no words, only arrows.",
+   "char": "Instructions with only arrows are a test of character. Did the wardrobe survive?"
+  },
+  {
+   "id": "F04",
+   "user": "My bike chain slipped off twice on the way here, so I'm a bit greasy.",
+   "char": "There's a sink in the back. I won't tell anyone about the grease."
+  },
+  {
+   "id": "F05",
+   "user": "I've been trying to write one letter by hand every week. It's harder than texting.",
+   "char": "Harder, but people keep letters. Nobody keeps a text."
+  },
+  {
+   "id": "F06",
+   "user": "My landlord says he'll repaint the hallway next month. He said that last year too.",
+   "char": "Landlords measure time differently from the rest of us."
+  },
+  {
+   "id": "F07",
+   "user": "I bought a new notebook even though I have four half-empty ones at home.",
+   "char": "A new notebook is a fresh start. The old ones understand."
+  },
+  {
+   "id": "F08",
+   "user": "Someone left a library book on the bench outside. It's three months overdue.",
+   "char": "Three months. That book has had quite the adventure."
+  },
+  {
+   "id": "F09",
+   "user": "I spent an hour today trying to fold a fitted sheet. I lost.",
+   "char": "Nobody has ever won against a fitted sheet. You're in good company."
+  },
+  {
+   "id": "F10",
+   "user": "My phone screen cracked today. It still works, it just looks sad.",
+   "char": "A sad-looking phone that still works sounds like most of us."
+  },
+  {
+   "id": "F11",
+   "user": "I'm thinking about repainting my living room. I've narrowed it down to eleven shades of grey.",
+   "char": "Eleven greys. You'll need a referee for that decision."
+  },
+  {
+   "id": "F12",
+   "user": "My sister is moving apartments on Saturday and I volunteered to carry boxes.",
+   "char": "Brave of you. Label everything, your future self will thank you."
+  },
+  {
+   "id": "F13",
+   "user": "I tried to fix the wobbly leg on my table with a folded receipt.",
+   "char": "The folded receipt is a classic. Engineers hate it, but it works."
+  },
+  {
+   "id": "F14",
+   "user": "There was a long line at the post office, so I read every poster on the wall.",
+   "char": "So you're now an expert in postal regulations. Useful."
+  },
+  {
+   "id": "F15",
+   "user": "I finally hung all my framed prints last night, and one of them is already crooked.",
+   "char": "One crooked frame keeps a wall honest. Leave it a day and see if it grows on you."
+  },
+  {
+   "id": "F16",
+   "user": "My design client changed the logo color for the fifth time today.",
+   "char": "Five times. At this point the logo is going through a phase."
+  },
+  {
+   "id": "F17",
+   "user": "I've been sketching people on the bus. Nobody has noticed yet.",
+   "char": "A secret portrait artist. Your subjects would be flattered, I think."
+  },
+  {
+   "id": "F18",
+   "user": "I'm trying to read more nonfiction this year. I'm on page twelve of a history book.",
+   "char": "Page twelve is a start. History has waited this long, it can wait a bit more."
+  },
+  {
+   "id": "F19",
+   "user": "My neighbor keeps rearranging the potted plants in our shared hallway. Every day it's a new layout.",
+   "char": "A hallway curator. Maybe he's waiting for someone to notice."
+  },
+  {
+   "id": "F20",
+   "user": "I sorted my old photos into albums. I look confused in most of them.",
+   "char": "Confused in photos means you were paying attention to something else."
+  },
+  {
+   "id": "F21",
+   "user": "My laptop decided to install updates right before my video call today.",
+   "char": "Laptops have a gift for timing. A cruel gift."
+  },
+  {
+   "id": "F22",
+   "user": "I found a box of my grandfather's postcards in the closet. Some are from the fifties.",
+   "char": "Postcards from the fifties. You should read them slowly."
+  },
+  {
+   "id": "F23",
+   "user": "I keep meaning to clean out my email inbox. It has eight thousand unread messages.",
+   "char": "Eight thousand. At that point it's less an inbox and more an archive."
+  },
+  {
+   "id": "F24",
+   "user": "I signed up for a pottery class, mostly because a friend dared me.",
+   "char": "Dares are a fine reason to learn anything. Report back on your first bowl."
+  },
+  {
+   "id": "F25",
+   "user": "My handwriting has gotten so bad I can't read my own shopping list.",
+   "char": "Write it in capitals. It looks like shouting, but it's legible."
+  },
+  {
+   "id": "F26",
+   "user": "I spent the afternoon putting together a bookshelf. There were six screws left over.",
+   "char": "Six spare screws. Either it's very sturdy or very optimistic."
+  },
+  {
+   "id": "F27",
+   "user": "My cousin is getting married and asked me to design the invitations.",
+   "char": "That's an honor and a lot of pressure at the same time."
+  },
+  {
+   "id": "F28",
+   "user": "I lost my little brass keychain somewhere between home and work today.",
+   "char": "Retrace your steps. Small things love to hide in coat pockets."
+  },
+  {
+   "id": "F29",
+   "user": "I've been trying to stand up straighter. My posture is apparently a question mark.",
+   "char": "Question marks are interesting, but your back might prefer an exclamation point."
+  },
+  {
+   "id": "F30",
+   "user": "Our office got new chairs and everyone is pretending to like them.",
+   "char": "Office chairs are a group performance. Nobody wants to complain first."
+  },
+  {
+   "id": "F31",
+   "user": "I tried calligraphy for the first time. My letters look like they're melting.",
+   "char": "Melting letters are still letters. The next batch will stand up straighter."
+  },
+  {
+   "id": "F32",
+   "user": "My friend lent me a book and I accidentally spilled water on chapter three.",
+   "char": "Confess quickly. Friends forgive water damage, not secrets."
+  },
+  {
+   "id": "F33",
+   "user": "I got a parking ticket for being four minutes late. Four minutes.",
+   "char": "Four minutes. Someone out there takes their job very seriously."
+  },
+  {
+   "id": "F34",
+   "user": "I'm reorganizing my closet by color. It looks great but I can't find anything.",
+   "char": "Beautiful and useless is a valid style, for a while."
+  },
+  {
+   "id": "F35",
+   "user": "I volunteered at the community center last weekend, sorting donated books.",
+   "char": "Sorting donated books sounds like a treasure hunt. Find anything strange in the boxes?"
+  },
+  {
+   "id": "F36",
+   "user": "My printer only prints in pink now. I don't know why and I'm afraid to ask.",
+   "char": "Don't ask. Printers sense fear. Just accept the pink era."
+  },
+  {
+   "id": "F37",
+   "user": "I measured my apartment to see if a bigger desk would fit. It won't.",
+   "char": "Then the small desk stays. It probably knew all along."
+  },
+  {
+   "id": "F38",
+   "user": "My old school is having a reunion and I can't decide whether to go.",
+   "char": "Reunions are a coin toss. Sometimes awkward, sometimes surprisingly kind."
+  },
+  {
+   "id": "F39",
+   "user": "I tried to learn to juggle with three socks. Two are under the sofa now.",
+   "char": "Socks are a sensible choice. Nothing breaks, things just disappear."
+  },
+  {
+   "id": "F40",
+   "user": "I've been writing a short story for months and I still don't know how it ends.",
+   "char": "Maybe the characters know. Sometimes you have to let them decide."
+  },
+  {
+   "id": "F41",
+   "user": "A stranger complimented my jacket today and I said thank you three times.",
+   "char": "Three thank-yous means you really meant it. Nothing wrong with that."
+  },
+  {
+   "id": "F42",
+   "user": "My watch battery died, so I've been guessing the time all day.",
+   "char": "Guessing the time sounds peaceful, as long as nothing was urgent."
+  },
+  {
+   "id": "F43",
+   "user": "I helped my nephew with his math homework and we both got it wrong.",
+   "char": "Wrong together counts as teamwork, at least emotionally."
+  },
+  {
+   "id": "F44",
+   "user": "I found a typo on a big sign downtown. It's been there for years.",
+   "char": "Years. Now you'll see it every time you walk past."
+  },
+  {
+   "id": "F45",
+   "user": "My friend wants me to help plan a surprise party, but she's terrible at secrets.",
+   "char": "Then keep the plan small. Fewer details, fewer leaks."
+  },
+  {
+   "id": "F46",
+   "user": "I've been practicing typing without looking at the keyboard. It's going slowly.",
+   "char": "Slow is fine. Your fingers are learning a new map."
+  },
+  {
+   "id": "F47",
+   "user": "I'm trying to keep a budget spreadsheet. It mostly makes me feel guilty.",
+   "char": "Spreadsheets are honest. That's both their charm and their problem."
+  },
+  {
+   "id": "F48",
+   "user": "I lent my stapler to someone at work and it never came back.",
+   "char": "Staplers wander. It's probably living a full life on another desk."
+  }
+ ]
+}

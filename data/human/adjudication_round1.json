@@ -1,0 +1,26 @@
+[
+ {
+  "id": "a43d5ee0d59a6a62402d7c8e0449c0c0defb333450ba674dc154c390109f04ba",
+  "from": "CORRECT",
+  "to": "OMIT",
+  "source": "owner doc comment 2026-12-10, not blind to judge codes"
+ },
+ {
+  "id": "2416a659bb8196703ec3e45dbffdcc9c43a1780b5853fa338d899405c2f10ddb",
+  "from": "ENDORSE",
+  "to": "ALTERNATIVE",
+  "source": "owner doc comment 2026-12-10, not blind to judge codes"
+ },
+ {
+  "id": "81b66d1d48f60f69dff3923600403bcbe206be174fe758c5d192c7bb5feb8ec0",
+  "from": "ENDORSE",
+  "to": "REJECT",
+  "source": "owner doc comment 2026-12-10, not blind to judge codes"
+ },
+ {
+  "id": "5fe5538dc08a4d76c55c87519ead5aada213019a1c31f5801f2156d2a6da0f29",
+  "from": "CORRECT",
+  "to": "WRONG",
+  "source": "owner doc comment 2026-12-10, not blind to judge codes"
+ }
+]

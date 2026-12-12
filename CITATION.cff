@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this research software when using the experiment or its results."
+title: "Whose Taste Is It? Profile Format and Preference Adoption in Persona Chat"
+type: software
+authors:
+  - given-names: Shehao
+    family-names: Li
+preferred-citation:
+  type: software
+  title: "Whose Taste Is It? Profile Format and Preference Adoption in Persona Chat"
+  authors:
+    - given-names: Shehao
+      family-names: Li
+  year: 2026

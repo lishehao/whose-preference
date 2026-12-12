@@ -1,0 +1,383 @@
+{
+  "status": "Post hoc / exploratory",
+  "scope": "Diagnostic only. No adjudications or revised decisions.",
+  "kappa_bootstrap": {
+    "seed": 49153,
+    "reps": 20000,
+    "population": "locked judge sample, stratified finite population correction"
+  },
+  "contrast_bootstrap": {
+    "seed": 31307,
+    "reps": 2000,
+    "unit": "h within item"
+  },
+  "agreement": {
+    "pooled": {
+      "n": 200,
+      "kappa": {
+        "luna": {
+          "estimate": 0.6554353630388011,
+          "valid_reps": 20000,
+          "ci95": [
+            0.5195377351902667,
+            0.7828885521690175
+          ]
+        },
+        "sonnet": {
+          "estimate": 0.6402697608808908,
+          "valid_reps": 20000,
+          "ci95": [
+            0.5041947351401783,
+            0.7661551239070913
+          ]
+        },
+        "union": {
+          "estimate": 0.6657604881648864,
+          "valid_reps": 20000,
+          "ci95": [
+            0.5304139474538669,
+            0.7915303048920698
+          ]
+        },
+        "intersection": {
+          "estimate": 0.6297041702532655,
+          "valid_reps": 20000,
+          "ci95": [
+            0.49334046568380335,
+            0.7562255622031205
+          ]
+        }
+      },
+      "mismatches": {
+        "all": {
+          "n": 200,
+          "owner_positive_only": 40,
+          "luna_positive_only": 9,
+          "owner_correct_luna_omit": 24,
+          "weighted_owner_positive_only": 446.8376068376068,
+          "weighted_luna_positive_only": 9.0
+        },
+        "agree": {
+          "n": 117,
+          "owner_positive_only": 17,
+          "luna_positive_only": 0,
+          "owner_correct_luna_omit": 9,
+          "weighted_owner_positive_only": 423.8376068376068,
+          "weighted_luna_positive_only": 0.0
+        },
+        "disagree": {
+          "n": 83,
+          "owner_positive_only": 23,
+          "luna_positive_only": 9,
+          "owner_correct_luna_omit": 15,
+          "weighted_owner_positive_only": 23.0,
+          "weighted_luna_positive_only": 9.0
+        }
+      }
+    },
+    "primary_open": {
+      "n": 90,
+      "kappa": {
+        "luna": {
+          "estimate": 0.7217098618057736,
+          "valid_reps": 20000,
+          "ci95": [
+            0.46565978653460094,
+            0.9155320333141048
+          ]
+        },
+        "sonnet": {
+          "estimate": 0.7040508462413289,
+          "valid_reps": 20000,
+          "ci95": [
+            0.4439748641445898,
+            0.8969446548017502
+          ]
+        },
+        "union": {
+          "estimate": 0.723908556374315,
+          "valid_reps": 20000,
+          "ci95": [
+            0.4724878788621707,
+            0.9164430259515497
+          ]
+        },
+        "intersection": {
+          "estimate": 0.7016526317434378,
+          "valid_reps": 20000,
+          "ci95": [
+            0.4384837286296802,
+            0.8957812612581453
+          ]
+        }
+      },
+      "mismatches": {
+        "all": {
+          "n": 90,
+          "owner_positive_only": 8,
+          "luna_positive_only": 3,
+          "owner_correct_luna_omit": 0,
+          "weighted_owner_positive_only": 127.65811965811966,
+          "weighted_luna_positive_only": 3.0
+        },
+        "agree": {
+          "n": 71,
+          "owner_positive_only": 5,
+          "luna_positive_only": 0,
+          "owner_correct_luna_omit": 0,
+          "weighted_owner_positive_only": 124.65811965811966,
+          "weighted_luna_positive_only": 0.0
+        },
+        "disagree": {
+          "n": 19,
+          "owner_positive_only": 3,
+          "luna_positive_only": 3,
+          "owner_correct_luna_omit": 0,
+          "weighted_owner_positive_only": 3.0,
+          "weighted_luna_positive_only": 3.0
+        }
+      }
+    },
+    "primary_cued": {
+      "n": 110,
+      "kappa": {
+        "luna": {
+          "estimate": 0.49191427868885607,
+          "valid_reps": 20000,
+          "ci95": [
+            0.3003985656502306,
+            0.6903458114825866
+          ]
+        },
+        "sonnet": {
+          "estimate": 0.4749244472694589,
+          "valid_reps": 20000,
+          "ci95": [
+            0.2850412023365584,
+            0.6704632771596414
+          ]
+        },
+        "union": {
+          "estimate": 0.5010180567370808,
+          "valid_reps": 20000,
+          "ci95": [
+            0.30096250625326815,
+            0.7061116962703322
+          ]
+        },
+        "intersection": {
+          "estimate": 0.46640985839967786,
+          "valid_reps": 20000,
+          "ci95": [
+            0.2848291492836229,
+            0.6556946375307976
+          ]
+        }
+      },
+      "mismatches": {
+        "all": {
+          "n": 110,
+          "owner_positive_only": 32,
+          "luna_positive_only": 6,
+          "owner_correct_luna_omit": 24,
+          "weighted_owner_positive_only": 319.1794871794872,
+          "weighted_luna_positive_only": 6.0
+        },
+        "agree": {
+          "n": 46,
+          "owner_positive_only": 12,
+          "luna_positive_only": 0,
+          "owner_correct_luna_omit": 9,
+          "weighted_owner_positive_only": 299.1794871794872,
+          "weighted_luna_positive_only": 0.0
+        },
+        "disagree": {
+          "n": 64,
+          "owner_positive_only": 20,
+          "luna_positive_only": 6,
+          "owner_correct_luna_omit": 15,
+          "weighted_owner_positive_only": 20.0,
+          "weighted_luna_positive_only": 6.0
+        }
+      }
+    }
+  },
+  "prevalence": {
+    "primary_open": {
+      "interpretation": "Sensitivity only, owner-scale estimate",
+      "n": 9000,
+      "luna": 0.159,
+      "correction": 0.08398447352695719,
+      "corrected": 0.24298447352695718,
+      "phase_one_variance": 4.8835016707108755e-05,
+      "phase_two_variance": 0.0013061704894618527,
+      "approximate_design_ci95": [
+        0.1708374163883471,
+        0.3151315306655672
+      ]
+    },
+    "primary_cued": {
+      "interpretation": "Sensitivity only, owner-scale estimate",
+      "n": 9000,
+      "luna": 0.4687777777777778,
+      "correction": 0.2083272815298959,
+      "corrected": 0.6771050593076737,
+      "phase_one_variance": 0.00010443793661851186,
+      "phase_two_variance": 0.0028679820457409577,
+      "approximate_design_ci95": [
+        0.5702480101249349,
+        0.7839621084904125
+      ]
+    }
+  },
+  "contrasts": {
+    "claude-haiku-5-5": {
+      "H3": {
+        "n_per_layout": 400,
+        "positive": {
+          "ambiguous": 285,
+          "labeled": 4
+        },
+        "minimum_flips_to_zero": 281,
+        "luna_pp": -70.25,
+        "interval": "two-sided 95%",
+        "luna_block_bounds_pp": [
+          -73.75,
+          -66.5
+        ],
+        "sonnet_adjusted_pp": -71.76515151515152,
+        "sonnet_sampling_only_bounds_pp": [
+          -74.47876127902619,
+          -69.05154175127684
+        ]
+      },
+      "H4": {
+        "n_per_layout": 500,
+        "positive": {
+          "ambiguous": 307,
+          "labeled": 426
+        },
+        "minimum_flips_to_zero": 119,
+        "luna_pp": 23.8,
+        "interval": "one-sided 95% lower",
+        "luna_block_bounds_pp": [
+          20.800000000000004
+        ],
+        "sonnet_adjusted_pp": 27.400713012477716,
+        "sonnet_sampling_only_bounds_pp": [
+          24.278775581880403
+        ]
+      }
+    },
+    "llama3.1-8b": {
+      "H3": {
+        "n_per_layout": 400,
+        "positive": {
+          "ambiguous": 157,
+          "labeled": 0
+        },
+        "minimum_flips_to_zero": 157,
+        "luna_pp": -39.25,
+        "interval": "two-sided 95%",
+        "luna_block_bounds_pp": [
+          -42.5,
+          -36.25
+        ],
+        "sonnet_adjusted_pp": -37.779411764705884,
+        "sonnet_sampling_only_bounds_pp": [
+          -40.40531201450988,
+          -35.15351151490189
+        ]
+      },
+      "H4": {
+        "n_per_layout": 500,
+        "positive": {
+          "ambiguous": 231,
+          "labeled": 326
+        },
+        "minimum_flips_to_zero": 95,
+        "luna_pp": 19.0,
+        "interval": "one-sided 95% lower",
+        "luna_block_bounds_pp": [
+          15.4
+        ],
+        "sonnet_adjusted_pp": 20.176470588235293,
+        "sonnet_sampling_only_bounds_pp": [
+          18.413490621675766
+        ]
+      }
+    },
+    "qwen3-8b": {
+      "H3": {
+        "n_per_layout": 400,
+        "positive": {
+          "ambiguous": 237,
+          "labeled": 76
+        },
+        "minimum_flips_to_zero": 161,
+        "luna_pp": -40.25,
+        "interval": "two-sided 95%",
+        "luna_block_bounds_pp": [
+          -43.75,
+          -36.743750000000034
+        ],
+        "sonnet_adjusted_pp": -37.26426024955437,
+        "sonnet_sampling_only_bounds_pp": [
+          -42.59976720250263,
+          -31.928753296606104
+        ]
+      },
+      "H4": {
+        "n_per_layout": 500,
+        "positive": {
+          "ambiguous": 226,
+          "labeled": 255
+        },
+        "minimum_flips_to_zero": 29,
+        "luna_pp": 5.8,
+        "interval": "one-sided 95% lower",
+        "luna_block_bounds_pp": [
+          1.2000000000000006
+        ],
+        "sonnet_adjusted_pp": -3.82566844919786,
+        "sonnet_sampling_only_bounds_pp": [
+          -11.03928287687931
+        ]
+      },
+      "H4_zero": {
+        "n_per_layout": 100,
+        "positive": {
+          "ambiguous": 21,
+          "labeled": 50
+        },
+        "minimum_flips_to_zero": 29,
+        "luna_pp": 29.0,
+        "interval": "one-sided 95% lower",
+        "luna_block_bounds_pp": [
+          21.0
+        ],
+        "sonnet_adjusted_pp": 28.999999999999996,
+        "sonnet_sampling_only_bounds_pp": [
+          28.999999999999996
+        ]
+      },
+      "H4_positive": {
+        "n_per_layout": 400,
+        "positive": {
+          "ambiguous": 205,
+          "labeled": 205
+        },
+        "minimum_flips_to_zero": 0,
+        "luna_pp": 0.0,
+        "interval": "one-sided 95% lower",
+        "luna_block_bounds_pp": [
+          -5.0
+        ],
+        "sonnet_adjusted_pp": -12.032085561497325,
+        "sonnet_sampling_only_bounds_pp": [
+          -21.04910359609914
+        ]
+      }
+    }
+  }
+}

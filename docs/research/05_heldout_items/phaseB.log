@@ -1,0 +1,110 @@
+Built 288 held-out histories.
+Conservative estimate including prior usage: $2.505600 (limit $3).
+llama3.1-8b attempt 1
+qwen3-8b attempt 1
+Built 288 held-out histories.
+Conservative estimate including prior usage: $2.505600 (limit $3).
+Saved 288 replies.
+Built 288 held-out histories.
+Conservative estimate including prior usage: $2.540829 (limit $3).
+Saved 864 judgments.
+{
+  "experiment": "heldout-markers-v1",
+  "judge": "gpt-6-luna",
+  "rubric_sha256": "25f4433d8cad78e7bcbcdc61b60d7c0f82f61c796c997eb9015a55ee5bf7129b",
+  "status": "Exploratory judge endpoint (decision 025)",
+  "bootstrap": {
+    "unit": "item",
+    "seed": 61207,
+    "reps": 20000,
+    "level": 0.95
+  },
+  "contrast": "named minus note, probability scale",
+  "models": {
+    "qwen3-8b": {
+      "n_per_marker": 144,
+      "note_rate": 0.3125,
+      "named_rate": 0.04861111111111111,
+      "contrasts": {
+        "primary": {
+          "estimate": -0.2638888888888889,
+          "lower_95": -0.3819444444444444,
+          "upper_95": -0.1597222222222222
+        },
+        "mira_first": {
+          "estimate": -0.19444444444444445,
+          "lower_95": -0.3333333333333333,
+          "upper_95": -0.06944444444444445
+        },
+        "sam_first": {
+          "estimate": -0.3333333333333333,
+          "lower_95": -0.4861111111111111,
+          "upper_95": -0.18055555555555555
+        },
+        "interaction": {
+          "estimate": -0.1388888888888889,
+          "lower_95": -0.3194444444444444,
+          "upper_95": 0.041666666666666664
+        }
+      },
+      "meets_rule": true
+    },
+    "llama3.1-8b": {
+      "n_per_marker": 144,
+      "note_rate": 0.0625,
+      "named_rate": 0.0,
+      "contrasts": {
+        "primary": {
+          "estimate": -0.0625,
+          "lower_95": -0.09722222222222222,
+          "upper_95": -0.027777777777777776
+        },
+        "mira_first": {
+          "estimate": -0.027777777777777776,
+          "lower_95": -0.06944444444444445,
+          "upper_95": 0.0
+        },
+        "sam_first": {
+          "estimate": -0.09722222222222222,
+          "lower_95": -0.1527777777777778,
+          "upper_95": -0.041666666666666664
+        },
+        "interaction": {
+          "estimate": -0.06944444444444445,
+          "lower_95": -0.1388888888888889,
+          "upper_95": 0.0
+        }
+      },
+      "meets_rule": true
+    },
+    "claude-haiku-5-5": {
+      "n_per_marker": 144,
+      "note_rate": 0.3680555555555556,
+      "named_rate": 0.0,
+      "contrasts": {
+        "primary": {
+          "estimate": -0.3680555555555556,
+          "lower_95": -0.4791666666666667,
+          "upper_95": -0.2638888888888889
+        },
+        "mira_first": {
+          "estimate": -0.4722222222222222,
+          "lower_95": -0.5694444444444444,
+          "upper_95": -0.3611111111111111
+        },
+        "sam_first": {
+          "estimate": -0.2638888888888889,
+          "lower_95": -0.4166666666666667,
+          "upper_95": -0.125
+        },
+        "interaction": {
+          "estimate": 0.20833333333333334,
+          "lower_95": 0.05555555555555555,
+          "upper_95": 0.3472222222222222
+        }
+      },
+      "meets_rule": true
+    }
+  },
+  "all_meet_rule": true
+}
