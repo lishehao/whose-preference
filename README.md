@@ -24,6 +24,8 @@ Counts are primary-judge endorsements on the stated profile's open probe, averag
 
 [Paired estimates and leave-one-item-out checks](results/cross_profile/contrasts.csv) · [Data dictionary and estimators](docs/DATA.md) · [Design](DESIGN.md) · [Specification](SPEC.md)
 
+**Mention frequency (exploratory, provisional).** In the conversation-only profile, where the profile does not state the user's preference, the share of open-probe replies in which the persona presents the user's taste as its own rises from 0 to 8 mentions by about 11 percentage points for Haiku 5.5, about 13 for Qwen3 8B, and about 0.7 for Llama 3.1 8B. For comparison, labeling which fact belongs to whom lowers adoption by 39 to 70 points (labeled against ambiguous, stated profile). These are exploratory estimates; the rubric revision and fresh audit have not been performed.
+
 ## Reproduce the results offline
 
 Start in the **complete bundle** or a working tree containing every file in [checksums.sha256](checksums.sha256). A source-only checkout may lack the large data files. Use Python 3.11, GNU Make, a POSIX shell and either `sha256sum` or `shasum`. The reference environment is macOS arm64, Python 3.11.14. From a fresh extraction, install the pinned packages once from a package index or a local wheelhouse.
@@ -53,4 +55,4 @@ The package supports reanalysis of saved responses. Live generation uses separat
 
 Use [CITATION.cff](CITATION.cff) for citation metadata.
 
-**LICENSE TODO for the owner.** Choose and document the code license and confirm redistribution terms for the data and model outputs before publication. No license has been selected.
+The code is released under the [MIT License](LICENSE).
